@@ -17,12 +17,16 @@ import 'package:utilz_hub/features/home/tool_router.dart';
 /// Also produces the Play Store screenshots (see test_driver/).
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
-  var surfaceConverted = false;
+  var convertedInThisTest = false;
+  setUp(() => convertedInThisTest = false);
 
   Future<void> shot(WidgetTester tester, String name) async {
-    if (Platform.isAndroid && !surfaceConverted) {
+    // Close the keyboard so the screenshot shows the whole screen.
+    FocusManager.instance.primaryFocus?.unfocus();
+    await tester.pumpAndSettle(const Duration(milliseconds: 300));
+    if (Platform.isAndroid && !convertedInThisTest) {
       await binding.convertFlutterSurfaceToImage();
-      surfaceConverted = true;
+      convertedInThisTest = true;
     }
     await tester.pumpAndSettle();
     await binding.takeScreenshot(name);

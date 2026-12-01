@@ -1,0 +1,18 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v3.2 scheme (APK Signature Scheme v3.2): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+V2 Signer: certificate DN: CN=Madhav Penukonda, O=Utilz Hub, L=Bengaluru, ST=Karnataka, C=IN
+V2 Signer: certificate SHA-256 digest: a678d8efa4a7061bf11d8d254bcf972a013d14f78bea89e88c3b151fb71f72e5
+V2 Signer: certificate SHA-1 digest: 049a0cbcc2432a201cefdc10648cdd22ac5fa7c1
+V2 Signer: certificate MD5 digest: 9fd223896b69e2826a6c66f901fdd5f2
+V2 Signer: key algorithm: RSA
+V2 Signer: key size (bits): 4096
+V2 Signer: public key SHA-256 digest: 3806dedac63779b802786a06ac71fcfce3db66e7fd996eb52369f60935ad1a3c
+V2 Signer: public key SHA-1 digest: 7d8d3b79e559c4d0da6a0ed0f7d32661cdbae379
+V2 Signer: public key MD5 digest: eaa1a9ea7b6ae71e878e2bd68c671b28

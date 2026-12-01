@@ -1,0 +1,718 @@
+--------- beginning of main
+12-01 12:00:15.240  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Argon.ogg; assuming invalid
+12-01 12:00:15.241  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Barium.ogg; assuming invalid
+12-01 12:00:15.242  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Carbon.ogg; assuming invalid
+12-01 12:00:15.243  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Cesium.ogg; assuming invalid
+12-01 12:00:15.244  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Fermium.ogg; assuming invalid
+12-01 12:00:15.246  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Hassium.ogg; assuming invalid
+12-01 12:00:15.248  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Helium.ogg; assuming invalid
+12-01 12:00:15.250  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Krypton.ogg; assuming invalid
+12-01 12:00:15.251  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Neon.ogg; assuming invalid
+12-01 12:00:15.252  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Neptunium.ogg; assuming invalid
+12-01 12:00:15.253  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Nobelium.ogg; assuming invalid
+12-01 12:00:15.260  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Osmium.ogg; assuming invalid
+12-01 12:00:15.261  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Oxygen.ogg; assuming invalid
+12-01 12:00:15.262  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Platinum.ogg; assuming invalid
+12-01 12:00:15.262  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Plutonium.ogg; assuming invalid
+12-01 12:00:15.263  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Promethium.ogg; assuming invalid
+12-01 12:00:15.264  2245  2581 W MediaProvider: Missing volume for /system/media/audio/alarms/Scandium.ogg; assuming invalid
+12-01 12:00:15.266  1321  1897 E MetadataRetrieverClient: failed to extract an album art
+12-01 12:00:15.268  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Adara.ogg; assuming invalid
+12-01 12:00:15.269  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Aldebaran.ogg; assuming invalid
+12-01 12:00:15.269  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Altair.ogg; assuming invalid
+12-01 12:00:15.270  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Alya.ogg; assuming invalid
+12-01 12:00:15.271  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Antares.ogg; assuming invalid
+12-01 12:00:15.271  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Antimony.ogg; assuming invalid
+12-01 12:00:15.272  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Arcturus.ogg; assuming invalid
+12-01 12:00:15.273  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Argon.ogg; assuming invalid
+12-01 12:00:15.274  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Beat_Box_Android.ogg; assuming invalid
+12-01 12:00:15.275  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Bellatrix.ogg; assuming invalid
+12-01 12:00:15.275  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Beryllium.ogg; assuming invalid
+12-01 12:00:15.276  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Betelgeuse.ogg; assuming invalid
+12-01 12:00:15.277  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/CaffeineSnake.ogg; assuming invalid
+12-01 12:00:15.278  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Canopus.ogg; assuming invalid
+12-01 12:00:15.279  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Capella.ogg; assuming invalid
+12-01 12:00:15.279  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Castor.ogg; assuming invalid
+12-01 12:00:15.280  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/CetiAlpha.ogg; assuming invalid
+12-01 12:00:15.281  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Cobalt.ogg; assuming invalid
+12-01 12:00:15.282  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Cricket.ogg; assuming invalid
+12-01 12:00:15.282  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/DearDeer.ogg; assuming invalid
+12-01 12:00:15.283  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Deneb.ogg; assuming invalid
+12-01 12:00:15.289  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Doink.ogg; assuming invalid
+12-01 12:00:15.289  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/DontPanic.ogg; assuming invalid
+12-01 12:00:15.290  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Drip.ogg; assuming invalid
+12-01 12:00:15.291  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Electra.ogg; assuming invalid
+12-01 12:00:15.291  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/F1_MissedCall.ogg; assuming invalid
+12-01 12:00:15.292  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/F1_New_MMS.ogg; assuming invalid
+12-01 12:00:15.293  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/F1_New_SMS.ogg; assuming invalid
+12-01 12:00:15.294  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Fluorine.ogg; assuming invalid
+12-01 12:00:15.294  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Fomalhaut.ogg; assuming invalid
+12-01 12:00:15.295  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Gallium.ogg; assuming invalid
+12-01 12:00:15.296  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Heaven.ogg; assuming invalid
+12-01 12:00:15.296  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Helium.ogg; assuming invalid
+12-01 12:00:15.297  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Highwire.ogg; assuming invalid
+12-01 12:00:15.298  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Hojus.ogg; assuming invalid
+12-01 12:00:15.298  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Iridium.ogg; assuming invalid
+12-01 12:00:15.299  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Krypton.ogg; assuming invalid
+12-01 12:00:15.300  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/KzurbSonar.ogg; assuming invalid
+12-01 12:00:15.301  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Lalande.ogg; assuming invalid
+12-01 12:00:15.301  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Merope.ogg; assuming invalid
+12-01 12:00:15.302  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Mira.ogg; assuming invalid
+12-01 12:00:15.304  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/OnTheHunt.ogg; assuming invalid
+12-01 12:00:15.378  2637  2637 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 12:00:15.379  2637  2637 D AndroidRuntime: CheckJNI is OFF
+12-01 12:00:15.434  2637  2637 W art     : Unexpected CPU variant for X86 using defaults: x86_64
+12-01 12:00:15.436  2637  2637 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-01 12:00:15.463  2637  2637 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-01 12:00:15.463  2637  2637 E android.os.Debug: failed to load memtrack module: -2
+12-01 12:00:15.464  2637  2637 I Radio-JNI: register_android_hardware_Radio DONE
+12-01 12:00:15.467  2637  2637 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-01 12:00:15.484  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones; assuming invalid
+--------- beginning of system
+12-01 12:00:15.485  1615  1629 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{ddc360c u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{882db55 2637 (unknown name)/2000/u-1 remote:460655e}: process crashing
+12-01 12:00:15.486  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Palladium.ogg; assuming invalid
+12-01 12:00:15.488  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Plastic_Pipe.ogg; assuming invalid
+12-01 12:00:15.489  1615  2183 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:00:15.490  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Polaris.ogg; assuming invalid
+12-01 12:00:15.500  2647  2647 W art     : Unexpected CPU variant for X86 using defaults: x86_64
+12-01 12:00:15.506  1615  2064 I ActivityManager: Start proc 2647:com.madhavp.utilzhub/u0a62 for activity com.madhavp.utilzhub/.MainActivity
+12-01 12:00:15.509  1321  1796 E MetadataRetrieverClient: failed to extract an album art
+12-01 12:00:15.535  2637  2637 I art     : System.exit called, status: 0
+12-01 12:00:15.535  2637  2637 I AndroidRuntime: VM exiting with result code 0.
+12-01 12:00:15.536  1303  2399 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 7753728
+12-01 12:00:15.536  1303  2399 D         : HostConnection::get() New Host Connection established 0x7eb8560e2120, tid 2399
+12-01 12:00:15.575  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Pollux.ogg; assuming invalid
+12-01 12:00:15.583  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Procyon.ogg; assuming invalid
+12-01 12:00:15.584  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Proxima.ogg; assuming invalid
+12-01 12:00:15.594  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Radon.ogg; assuming invalid
+12-01 12:00:15.595  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Rubidium.ogg; assuming invalid
+12-01 12:00:15.596  2647  2664 D skia    : [SkFontMgr Android Parser] '/product/etc/fonts_customization.xml' could not be opened
+12-01 12:00:15.606  2647  2647 W System  : ClassLoader referenced unknown path: 
+12-01 12:00:15.608  2169  2228 D EGL_emulation: eglMakeCurrent: 0x717fe0c560a0: ver 3 0 (tinfo 0x717fe0c0c5a0)
+12-01 12:00:15.613  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:15.620  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Selenium.ogg; assuming invalid
+12-01 12:00:15.624  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Shaula.ogg; assuming invalid
+12-01 12:00:15.626  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Sirrah.ogg; assuming invalid
+12-01 12:00:15.627  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/SpaceSeed.ogg; assuming invalid
+12-01 12:00:15.628  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Spica.ogg; assuming invalid
+12-01 12:00:15.629  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Strontium.ogg; assuming invalid
+12-01 12:00:15.630  2647  2647 I flutter : [IMPORTANT:flutter/shell/common/shell.cc(521)] [Action Required]: Impeller opt-out deprecated.
+12-01 12:00:15.630  2647  2647 I flutter :     The application opted out of Impeller by either using the
+12-01 12:00:15.630  2647  2647 I flutter :     `--no-enable-impeller` flag or the
+12-01 12:00:15.630  2647  2647 I flutter :     `io.flutter.embedding.android.EnableImpeller` `AndroidManifest.xml` entry.
+12-01 12:00:15.630  2647  2647 I flutter :     These options are going to go away in an upcoming Flutter release. Remove
+12-01 12:00:15.630  2647  2647 I flutter :     the explicit opt-out. If you need to opt-out, please report a bug describing
+12-01 12:00:15.630  2647  2647 I flutter :     the issue.
+12-01 12:00:15.630  2647  2647 I flutter : 
+12-01 12:00:15.630  2647  2647 I flutter :     https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+12-01 12:00:15.630  2647  2647 I flutter : 
+12-01 12:00:15.631  2647  2647 D         : HostConnection::get() New Host Connection established 0x717fdc42f5a0, tid 2647
+12-01 12:00:15.645  2647  2647 D EGL_emulation: eglCreateContext: 0x717fe87310a0: maj 3 min 0 rcv 3
+12-01 12:00:15.648  2647  2647 D EGL_emulation: eglCreateContext: 0x717fe87318c0: maj 3 min 0 rcv 3
+12-01 12:00:15.651  2647  2666 D         : HostConnection::get() New Host Connection established 0x717fdc42f7e0, tid 2666
+12-01 12:00:15.652  2647  2666 D EGL_emulation: eglMakeCurrent: 0x717fe87318c0: ver 3 0 (tinfo 0x717fdc43dee0)
+12-01 12:00:15.654  2647  2666 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008cdf
+12-01 12:00:15.654  2647  2666 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008824
+12-01 12:00:15.660  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Syrma.ogg; assuming invalid
+12-01 12:00:15.661  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/TaDa.ogg; assuming invalid
+12-01 12:00:15.663  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Talitha.ogg; assuming invalid
+12-01 12:00:15.664  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Tejat.ogg; assuming invalid
+12-01 12:00:15.665  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Thallium.ogg; assuming invalid
+12-01 12:00:15.666  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Tinkerbell.ogg; assuming invalid
+12-01 12:00:15.667  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Upsilon.ogg; assuming invalid
+12-01 12:00:15.668  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Vega.ogg; assuming invalid
+12-01 12:00:15.668  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Voila.ogg; assuming invalid
+12-01 12:00:15.670  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Xenon.ogg; assuming invalid
+12-01 12:00:15.671  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/Zirconium.ogg; assuming invalid
+12-01 12:00:15.672  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/arcturus.ogg; assuming invalid
+12-01 12:00:15.673  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/moonbeam.ogg; assuming invalid
+12-01 12:00:15.674  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/pixiedust.ogg; assuming invalid
+12-01 12:00:15.676  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/pizzicato.ogg; assuming invalid
+12-01 12:00:15.676  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/regulus.ogg; assuming invalid
+12-01 12:00:15.677  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/sirius.ogg; assuming invalid
+12-01 12:00:15.678  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/tweeters.ogg; assuming invalid
+12-01 12:00:15.679  2245  2581 W MediaProvider: Missing volume for /system/media/audio/notifications/vega.ogg; assuming invalid
+12-01 12:00:15.693  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/ANDROMEDA.ogg; assuming invalid
+12-01 12:00:15.694  1321  1897 E MetadataRetrieverClient: failed to extract an album art
+12-01 12:00:15.707  2647  2666 E eglCodecCommon: glUtilsParamSize: unknow param 0x000087fe
+12-01 12:00:15.708  1303  2399 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-01 12:00:15.766  2647  2670 I OpenGLRenderer: Initialized EGL, version 1.4
+12-01 12:00:15.766  2647  2670 D OpenGLRenderer: Swap behavior 1
+12-01 12:00:15.766  2647  2670 D         : HostConnection::get() New Host Connection established 0x717fe0c1b7e0, tid 2670
+12-01 12:00:15.769  2647  2670 D EGL_emulation: eglCreateContext: 0x717fe0c36fa0: maj 3 min 0 rcv 3
+12-01 12:00:15.772  2647  2670 D EGL_emulation: eglMakeCurrent: 0x717fe0c36fa0: ver 3 0 (tinfo 0x717fe0c0ca20)
+12-01 12:00:15.783  2647  2670 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008cdf
+12-01 12:00:15.786  2647  2670 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008824
+12-01 12:00:15.792  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:15.807  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:15.824  2647  2665 D         : HostConnection::get() New Host Connection established 0x717fcc41d680, tid 2665
+12-01 12:00:15.827  2647  2665 D EGL_emulation: eglMakeCurrent: 0x717fe87310a0: ver 3 0 (tinfo 0x717fdc43db20)
+12-01 12:00:15.827  2647  2665 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008cdf
+12-01 12:00:15.828  2647  2665 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008824
+12-01 12:00:15.829  2647  2665 D EGL_emulation: eglCreateContext: 0x717fe0c36e60: maj 3 min 0 rcv 3
+12-01 12:00:15.835  2647  2665 D EGL_emulation: eglMakeCurrent: 0x717fe0c36e60: ver 3 0 (tinfo 0x717fdc43db20)
+12-01 12:00:15.836  2647  2665 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008cdf
+12-01 12:00:15.836  2647  2665 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008824
+12-01 12:00:15.844  2647  2665 D EGL_emulation: eglMakeCurrent: 0x717fe87310a0: ver 3 0 (tinfo 0x717fdc43db20)
+12-01 12:00:15.861  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:15.867  2647  2665 E eglCodecCommon: glUtilsParamSize: unknow param 0x000087fe
+12-01 12:00:15.869  2647  2665 D EGL_emulation: eglMakeCurrent: 0x717fe87310a0: ver 3 0 (tinfo 0x717fdc43db20)
+12-01 12:00:15.947  1615  2537 D DhcpClient: Broadcasting DHCPDISCOVER
+12-01 12:00:16.238  1607  1607 I dnsmasq : DHCPDISCOVER(wlan1) 02:00:00:44:55:66 
+12-01 12:00:16.238  1607  1607 I dnsmasq : DHCPOFFER(wlan1) 192.168.100.188 02:00:00:44:55:66 
+12-01 12:00:16.238  1607  1607 I dnsmasq : DHCPDISCOVER(wlan1) 02:00:00:44:55:66 
+12-01 12:00:16.238  1607  1607 I dnsmasq : DHCPOFFER(wlan1) 192.168.100.188 02:00:00:44:55:66 
+12-01 12:00:16.239  1615  2539 D DhcpClient: Received packet: 02:00:00:44:55:66 OFFER, ip /192.168.100.188, mask /255.255.255.0, DNS servers: /10.0.2.3 , gateways [/192.168.100.1] lease time 14400, domain null
+12-01 12:00:16.239  1615  2539 D DhcpClient: Received packet: 02:00:00:44:55:66 OFFER, ip /192.168.100.188, mask /255.255.255.0, DNS servers: /10.0.2.3 , gateways [/192.168.100.1] lease time 14400, domain null
+12-01 12:00:16.239  1615  2537 D DhcpClient: Got pending lease: IP address 192.168.100.188/24 Gateway 192.168.100.1  DNS servers: [ 10.0.2.3 ] Domains  DHCP server /192.168.100.1 Vendor info null lease 14400 seconds
+12-01 12:00:16.240  1615  2537 D DhcpClient: Broadcasting DHCPREQUEST ciaddr=0.0.0.0 request=192.168.100.188 serverid=192.168.100.1
+12-01 12:00:16.241  1607  1607 I dnsmasq : DHCPREQUEST(wlan1) 192.168.100.188 02:00:00:44:55:66 
+12-01 12:00:16.241  1607  1607 I dnsmasq : DHCPACK(wlan1) 192.168.100.188 02:00:00:44:55:66 android-bfb897b8448e5127
+12-01 12:00:16.245  1615  2539 D DhcpClient: Received packet: 02:00:00:44:55:66 ACK: your new IP /192.168.100.188, netmask /255.255.255.0, gateways [/192.168.100.1] DNS servers: /10.0.2.3 , lease time 14400
+12-01 12:00:16.245  1615  2537 D DhcpClient: Confirmed lease: IP address 192.168.100.188/24 Gateway 192.168.100.1  DNS servers: [ 10.0.2.3 ] Domains  DHCP server /192.168.100.1 Vendor info null lease 14400 seconds
+12-01 12:00:16.247  1322  1589 D CommandListener: Setting iface cfg
+12-01 12:00:16.250  1615  2537 D DhcpClient: Scheduling renewal in 7199s
+12-01 12:00:16.250  1615  2537 D DhcpClient: Scheduling rebind in 12599s
+12-01 12:00:16.250  1615  2537 D DhcpClient: Scheduling expiry in 14399s
+12-01 12:00:16.252  1615  1687 E WifiNative-HAL: setBssidBlacklist cmd 0 size 0
+12-01 12:00:16.252  1615  1691 D ConnectivityService: NetworkAgentInfo [WIFI () - 101] EVENT_NETWORK_INFO_CHANGED, going from CONNECTING to CONNECTED
+12-01 12:00:16.253  1615  1691 D ConnectivityService: Adding iface wlan0 to network 101
+12-01 12:00:16.257  1615  1687 E WifiStateMachine: Did not find remoteAddress {192.168.100.1} in /proc/net/arp
+12-01 12:00:16.258  1615  1687 E WifiStateMachine: Did not find remoteAddress {192.168.100.1} in /proc/net/arp
+12-01 12:00:16.258  1615  1687 W AlarmManager: Unrecognized alarm listener com.android.server.wifi.WifiConnectivityManager$3@d0a6c73
+12-01 12:00:16.258  1615  1687 E WifiScanner: listener cannot be found
+12-01 12:00:16.280  1322  1589 E Netd    : netlink response contains error (File exists)
+12-01 12:00:16.281  1615  1691 D ConnectivityService: Setting DNS servers for network 101 to [/10.0.2.3]
+12-01 12:00:16.291  2647  2670 D EGL_emulation: eglMakeCurrent: 0x717fe0c36fa0: ver 3 0 (tinfo 0x717fe0c0ca20)
+12-01 12:00:16.292  1615  1687 D WifiNetworkAgent: NetworkAgent: Received signal strength thresholds: []
+12-01 12:00:16.292  1615  1687 D WifiNative-HAL: stopRssiMonitoring, cmdId 0
+12-01 12:00:16.293  1615  1707 I GnssLocationProvider: WakeLock acquired by sendMessage(5, 0, null)
+12-01 12:00:16.293  1615  1707 I GnssLocationProvider: WakeLock acquired by sendMessage(6, 0, null)
+12-01 12:00:16.293  1615  1628 I GnssLocationProvider: WakeLock acquired by handleInjectNtpTime()
+12-01 12:00:16.293  1615  1628 I GnssLocationProvider: WakeLock released by handleMessage(5, 0, null)
+12-01 12:00:16.293  1615  1628 I GnssLocationProvider: WakeLock released by handleMessage(6, 0, null)
+12-01 12:00:16.300  1615  1905 I GnssLocationProvider: WakeLock acquired by sendMessage(10, 0, null)
+12-01 12:00:16.301  1615  1628 I GnssLocationProvider: WakeLock released by handleMessage(10, 0, null)
+12-01 12:00:16.301  1615  1905 I GnssLocationProvider: WakeLock released by handleInjectNtpTime()
+12-01 12:00:16.328  1615  1691 D ConnectivityService: NetworkAgentInfo [WIFI () - 101] validation passed
+12-01 12:00:16.329  1615  1691 D ConnectivityService: Switching to new default network: NetworkAgentInfo{ ni{[type: WIFI[], state: CONNECTED/CONNECTED, reason: (unspecified), extra: "AndroidWifi", failover: false, available: true, roaming: false, metered: false]}  network{101}  nethandle{433808132830}  lp{{InterfaceName: wlan0 LinkAddresses: [fe80::ff:fe44:5566/64,fec0::ff:fe44:5566/64,fec0::f17b:d34:b478:ce86/64,192.168.100.188/24,]  Routes: [fe80::/64 -> :: wlan0,::/0 -> fe80::ff:fe00:100 wlan0,fec0::/64 -> :: wlan0,192.168.100.0/24 -> 0.0.0.0 wlan0,0.0.0.0/0 -> 192.168.100.1 wlan0,] DnsAddresses: [10.0.2.3,] Domains: null MTU: 0 TcpBufferSizes: 524288,1048576,2097152,262144,524288,1048576}}  nc{[ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED LinkUpBandwidth>=1048576Kbps LinkDnBandwidth>=1048576Kbps SignalStrength: -50]}  Score{57}  everValidated{true}  lastValidated{true}  created{true} lingering{false} explicitlySelected{false} acceptUnvalidated{false} everCaptivePortalDetected{false} lastCaptivePortalDetected{false} }
+12-01 12:00:16.335  1322  1589 V IdletimerController: runCmd(/system/bin/ip6tables -w -t raw -A idletimer_raw_PREROUTING -i wlan0 -j IDLETIMER --timeout 15 --label 1 --send_nl_msg 1) res_ipv4=0, res_ipv6=0
+12-01 12:00:16.346  1322  1589 V IdletimerController: runCmd(/system/bin/ip6tables -w -t mangle -A idletimer_mangle_POSTROUTING -o wlan0 -j IDLETIMER --timeout 15 --label 1 --send_nl_msg 1) res_ipv4=0, res_ipv6=0
+12-01 12:00:16.348  1615  1691 D ConnectivityService: Sending DISCONNECTED broadcast for type 0 NetworkAgentInfo [MOBILE (LTE) - 100] isDefaultNetwork=true
+12-01 12:00:16.348  1615  1691 D ConnectivityService: Sending CONNECTED broadcast for type 1 NetworkAgentInfo [WIFI () - 101] isDefaultNetwork=true
+12-01 12:00:16.350  1615  2689 D WifiNetworkHistory: saving network history: "AndroidWifi"NONE gw: null Network Selection-status: NETWORK_SELECTION_ENABLED ephemeral=false choice:null link:0 status:0 nid:0 hasEverConnected: true
+12-01 12:00:16.350  1615  2689 V WifiNetworkHistory: writeKnownNetworkHistory write config "AndroidWifi"NONE
+12-01 12:00:16.620  1615  1636 I ActivityManager: Displayed com.madhavp.utilzhub/.MainActivity: +1s125ms
+12-01 12:00:16.634  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:16.635  1615  2071 I WindowManager: Destroying surface Surface(name=com.android.launcher3/com.android.launcher3.Launcher) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.AppWindowToken.notifyAppStopped:389 com.android.server.wm.WindowManagerService.notifyAppStopped:4456 com.android.server.am.ActivityStack.activityStoppedLocked:1252 com.android.server.am.ActivityManagerService.activityStopped:6903 
+12-01 12:00:16.649  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:16.654  1615  1636 I WindowManager: Destroying surface Surface(name=Starting com.madhavp.utilzhub) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:16.678  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:17.324  2245  2581 W MediaScanner: Error opening directory '/oem/media/', skipping: No such file or directory.
+12-01 12:00:17.340  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui; assuming invalid
+12-01 12:00:17.344  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Andromeda.ogg; assuming invalid
+12-01 12:00:17.346  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Aquila.ogg; assuming invalid
+12-01 12:00:17.347  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/ArgoNavis.ogg; assuming invalid
+12-01 12:00:17.348  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Atria.ogg; assuming invalid
+12-01 12:00:17.349  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/BOOTES.ogg; assuming invalid
+12-01 12:00:17.350  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Backroad.ogg; assuming invalid
+12-01 12:00:17.351  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/BeatPlucker.ogg; assuming invalid
+12-01 12:00:17.352  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/BentleyDubs.ogg; assuming invalid
+12-01 12:00:17.353  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Big_Easy.ogg; assuming invalid
+12-01 12:00:17.353  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/BirdLoop.ogg; assuming invalid
+12-01 12:00:17.354  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Bollywood.ogg; assuming invalid
+12-01 12:00:17.355  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/BussaMove.ogg; assuming invalid
+12-01 12:00:17.356  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/CANISMAJOR.ogg; assuming invalid
+12-01 12:00:17.357  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/CASSIOPEIA.ogg; assuming invalid
+12-01 12:00:17.357  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Cairo.ogg; assuming invalid
+12-01 12:00:17.358  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Calypso_Steel.ogg; assuming invalid
+12-01 12:00:17.360  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/CanisMajor.ogg; assuming invalid
+12-01 12:00:17.360  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/CaribbeanIce.ogg; assuming invalid
+12-01 12:00:17.361  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Carina.ogg; assuming invalid
+12-01 12:00:17.363  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Centaurus.ogg; assuming invalid
+12-01 12:00:17.363  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Champagne_Edition.ogg; assuming invalid
+12-01 12:00:17.364  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Club_Cubano.ogg; assuming invalid
+12-01 12:00:17.365  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/CrayonRock.ogg; assuming invalid
+12-01 12:00:17.366  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/CrazyDream.ogg; assuming invalid
+12-01 12:00:17.366  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/CurveBall.ogg; assuming invalid
+12-01 12:00:17.367  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Cygnus.ogg; assuming invalid
+12-01 12:00:17.368  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/DancinFool.ogg; assuming invalid
+12-01 12:00:17.369  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Ding.ogg; assuming invalid
+12-01 12:00:17.370  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/DonMessWivIt.ogg; assuming invalid
+12-01 12:00:17.371  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Draco.ogg; assuming invalid
+12-01 12:00:17.372  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/DreamTheme.ogg; assuming invalid
+12-01 12:00:17.373  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Eastern_Sky.ogg; assuming invalid
+12-01 12:00:17.374  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Enter_the_Nexus.ogg; assuming invalid
+12-01 12:00:17.374  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Eridani.ogg; assuming invalid
+12-01 12:00:17.375  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/EtherShake.ogg; assuming invalid
+12-01 12:00:17.376  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/FreeFlight.ogg; assuming invalid
+12-01 12:00:17.377  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/FriendlyGhost.ogg; assuming invalid
+12-01 12:00:17.378  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Funk_Yall.ogg; assuming invalid
+12-01 12:00:17.378  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/GameOverGuitar.ogg; assuming invalid
+12-01 12:00:17.379  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Gimme_Mo_Town.ogg; assuming invalid
+12-01 12:00:17.380  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Girtab.ogg; assuming invalid
+12-01 12:00:17.381  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Glacial_Groove.ogg; assuming invalid
+12-01 12:00:17.382  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Growl.ogg; assuming invalid
+12-01 12:00:17.383  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/HalfwayHome.ogg; assuming invalid
+12-01 12:00:17.384  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Hydra.ogg; assuming invalid
+12-01 12:00:17.385  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/InsertCoin.ogg; assuming invalid
+12-01 12:00:17.386  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Kuma.ogg; assuming invalid
+12-01 12:00:17.387  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/LoopyLounge.ogg; assuming invalid
+12-01 12:00:17.388  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/LoveFlute.ogg; assuming invalid
+12-01 12:00:17.388  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Lyra.ogg; assuming invalid
+12-01 12:00:17.390  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Machina.ogg; assuming invalid
+12-01 12:00:17.390  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/MidEvilJaunt.ogg; assuming invalid
+12-01 12:00:17.391  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/MildlyAlarming.ogg; assuming invalid
+12-01 12:00:17.392  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Nairobi.ogg; assuming invalid
+12-01 12:00:17.393  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Nassau.ogg; assuming invalid
+12-01 12:00:17.394  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/NewPlayer.ogg; assuming invalid
+12-01 12:00:17.401  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/No_Limits.ogg; assuming invalid
+12-01 12:00:17.403  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Noises1.ogg; assuming invalid
+12-01 12:00:17.403  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Noises2.ogg; assuming invalid
+12-01 12:00:17.404  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Noises3.ogg; assuming invalid
+12-01 12:00:17.405  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/OrganDub.ogg; assuming invalid
+12-01 12:00:17.406  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Orion.ogg; assuming invalid
+12-01 12:00:17.408  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/PERSEUS.ogg; assuming invalid
+12-01 12:00:17.408  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Paradise_Island.ogg; assuming invalid
+12-01 12:00:17.409  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Pegasus.ogg; assuming invalid
+12-01 12:00:17.410  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Perseus.ogg; assuming invalid
+12-01 12:00:17.411  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Playa.ogg; assuming invalid
+12-01 12:00:17.411  1321  1335 E MetadataRetrieverClient: failed to extract an album art
+12-01 12:00:17.412  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Pyxis.ogg; assuming invalid
+12-01 12:00:17.413  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Rasalas.ogg; assuming invalid
+12-01 12:00:17.414  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Revelation.ogg; assuming invalid
+12-01 12:00:17.415  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Rigel.ogg; assuming invalid
+12-01 12:00:17.416  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Ring_Classic_02.ogg; assuming invalid
+12-01 12:00:17.417  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Ring_Digital_02.ogg; assuming invalid
+12-01 12:00:17.421  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Ring_Synth_02.ogg; assuming invalid
+12-01 12:00:17.422  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Ring_Synth_04.ogg; assuming invalid
+12-01 12:00:17.423  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Road_Trip.ogg; assuming invalid
+12-01 12:00:17.423  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/RomancingTheTone.ogg; assuming invalid
+12-01 12:00:17.424  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Safari.ogg; assuming invalid
+12-01 12:00:17.425  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Savannah.ogg; assuming invalid
+12-01 12:00:17.426  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Scarabaeus.ogg; assuming invalid
+12-01 12:00:17.427  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Sceptrum.ogg; assuming invalid
+12-01 12:00:17.428  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Seville.ogg; assuming invalid
+12-01 12:00:17.429  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Shes_All_That.ogg; assuming invalid
+12-01 12:00:17.430  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/SilkyWay.ogg; assuming invalid
+12-01 12:00:17.431  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/SitarVsSitar.ogg; assuming invalid
+12-01 12:00:17.432  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Solarium.ogg; assuming invalid
+12-01 12:00:17.433  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/SpringyJalopy.ogg; assuming invalid
+12-01 12:00:17.433  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Steppin_Out.ogg; assuming invalid
+12-01 12:00:17.434  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Terminated.ogg; assuming invalid
+12-01 12:00:17.436  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Testudo.ogg; assuming invalid
+12-01 12:00:17.437  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Themos.ogg; assuming invalid
+12-01 12:00:17.438  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Third_Eye.ogg; assuming invalid
+12-01 12:00:17.439  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Thunderfoot.ogg; assuming invalid
+12-01 12:00:17.440  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/TwirlAway.ogg; assuming invalid
+12-01 12:00:17.440  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/URSAMINOR.ogg; assuming invalid
+12-01 12:00:17.441  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/UrsaMinor.ogg; assuming invalid
+12-01 12:00:17.442  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/VeryAlarmed.ogg; assuming invalid
+12-01 12:00:17.443  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Vespa.ogg; assuming invalid
+12-01 12:00:17.444  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/World.ogg; assuming invalid
+12-01 12:00:17.445  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/Zeta.ogg; assuming invalid
+12-01 12:00:17.446  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ringtones/hydra.ogg; assuming invalid
+12-01 12:00:17.447  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/Dock.ogg; assuming invalid
+12-01 12:00:17.448  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/Effect_Tick.ogg; assuming invalid
+12-01 12:00:17.448  1321  1897 E MetadataRetrieverClient: failed to extract an album art
+12-01 12:00:17.450  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/KeypressDelete.ogg; assuming invalid
+12-01 12:00:17.451  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/KeypressInvalid.ogg; assuming invalid
+12-01 12:00:17.452  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/KeypressReturn.ogg; assuming invalid
+12-01 12:00:17.453  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/KeypressSpacebar.ogg; assuming invalid
+12-01 12:00:17.454  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/KeypressStandard.ogg; assuming invalid
+12-01 12:00:17.455  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/Lock.ogg; assuming invalid
+12-01 12:00:17.456  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/LowBattery.ogg; assuming invalid
+12-01 12:00:17.458  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/Trusted.ogg; assuming invalid
+12-01 12:00:17.459  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/Undock.ogg; assuming invalid
+12-01 12:00:17.460  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/Unlock.ogg; assuming invalid
+12-01 12:00:17.461  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/VideoRecord.ogg; assuming invalid
+12-01 12:00:17.461  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/VideoStop.ogg; assuming invalid
+12-01 12:00:17.462  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/WirelessChargingStarted.ogg; assuming invalid
+12-01 12:00:17.463  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/camera_click.ogg; assuming invalid
+12-01 12:00:17.465  2245  2581 W MediaProvider: Missing volume for /system/media/audio/ui/camera_focus.ogg; assuming invalid
+12-01 12:00:17.486  2245  2581 V MediaScanner: pruneDeadThumbnailFiles... android.content.ContentProviderClient$CursorWrapperInner@fbc2fad
+12-01 12:00:17.487  2245  2581 V MediaScanner: /pruneDeadThumbnailFiles... android.content.ContentProviderClient$CursorWrapperInner@fbc2fad
+12-01 12:00:18.493  1615  1712 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-01 12:00:19.474  2455  2602 I GlobalDismissManager: no sender configured
+12-01 12:00:19.474  2455  2602 D AlertService: Beginning updateAlertNotification
+12-01 12:00:19.480  2455  2602 D AlertService: No fired or scheduled alerts
+12-01 12:00:19.483  2455  2602 D AlertService: Scheduling next alarm with AlarmScheduler. sEventReminderReceived: null
+12-01 12:00:19.487  2455  2602 D AlarmScheduler: No events found starting within 1 week.
+12-01 12:00:19.756  1615  1653 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-01 12:00:19.757  1615  1653 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-01 12:00:19.757  1615  1653 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-01 12:00:19.757  1615  1653 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-01 12:00:19.758  1615  1653 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-01 12:00:19.758  1615  1653 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-01 12:00:19.758  1615  1653 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-01 12:00:19.762  1841  1841 D CarrierSvcBindHelper: No carrier app for: 0
+12-01 12:00:19.771  1841  1841 D CarrierSvcBindHelper: No carrier app for: 0
+12-01 12:00:19.773  1615  1628 W LocationProviderProxy-network: Odd, no component found for service com.android.location.service.v3.NetworkLocationProvider
+12-01 12:00:19.773  1615  1628 W GeocoderProxy: Odd, no component found for service com.android.location.service.GeocodeProvider
+12-01 12:00:19.773  1615  1628 W GeofenceProxy: Odd, no component found for service com.android.location.service.GeofenceProvider
+12-01 12:00:19.773  1615  1628 W ActivityRecognitionProxy: Odd, no component found for service com.android.location.service.ActivityRecognitionProvider
+12-01 12:00:19.775  1615  1628 W LocationProviderProxy-network: Odd, no component found for service com.android.location.service.v3.NetworkLocationProvider
+12-01 12:00:19.776  1615  1628 W GeocoderProxy: Odd, no component found for service com.android.location.service.GeocodeProvider
+12-01 12:00:19.776  1615  1628 W GeofenceProxy: Odd, no component found for service com.android.location.service.GeofenceProvider
+12-01 12:00:19.776  1615  1628 W ActivityRecognitionProxy: Odd, no component found for service com.android.location.service.ActivityRecognitionProvider
+12-01 12:00:19.777  1841  1841 D CarrierSvcBindHelper: No carrier app for: 0
+12-01 12:00:19.778  1615  1628 W LocationProviderProxy-network: Odd, no component found for service com.android.location.service.v3.NetworkLocationProvider
+12-01 12:00:19.779  1615  1628 W GeocoderProxy: Odd, no component found for service com.android.location.service.GeocodeProvider
+12-01 12:00:19.779  1615  1628 W GeofenceProxy: Odd, no component found for service com.android.location.service.GeofenceProvider
+12-01 12:00:19.779  1615  1628 W ActivityRecognitionProxy: Odd, no component found for service com.android.location.service.ActivityRecognitionProvider
+12-01 12:00:19.781  1615  1628 W LocationProviderProxy-network: Odd, no component found for service com.android.location.service.v3.NetworkLocationProvider
+12-01 12:00:19.781  1841  1841 D CarrierSvcBindHelper: No carrier app for: 0
+12-01 12:00:19.781  1615  1628 W GeocoderProxy: Odd, no component found for service com.android.location.service.GeocodeProvider
+12-01 12:00:19.781  1615  1628 W GeofenceProxy: Odd, no component found for service com.android.location.service.GeofenceProvider
+12-01 12:00:19.781  1615  1628 W ActivityRecognitionProxy: Odd, no component found for service com.android.location.service.ActivityRecognitionProvider
+12-01 12:00:19.784  1615  1628 W LocationProviderProxy-network: Odd, no component found for service com.android.location.service.v3.NetworkLocationProvider
+12-01 12:00:19.784  1615  1628 W GeocoderProxy: Odd, no component found for service com.android.location.service.GeocodeProvider
+12-01 12:00:19.784  1615  1628 W GeofenceProxy: Odd, no component found for service com.android.location.service.GeofenceProvider
+12-01 12:00:19.784  1615  1628 W ActivityRecognitionProxy: Odd, no component found for service com.android.location.service.ActivityRecognitionProvider
+12-01 12:00:19.786  1841  1841 D CarrierSvcBindHelper: No carrier app for: 0
+12-01 12:00:19.786  1615  1628 W LocationProviderProxy-network: Odd, no component found for service com.android.location.service.v3.NetworkLocationProvider
+12-01 12:00:19.786  1615  1628 W GeocoderProxy: Odd, no component found for service com.android.location.service.GeocodeProvider
+12-01 12:00:19.786  1615  1628 W GeofenceProxy: Odd, no component found for service com.android.location.service.GeofenceProvider
+12-01 12:00:19.787  1615  1628 W ActivityRecognitionProxy: Odd, no component found for service com.android.location.service.ActivityRecognitionProvider
+12-01 12:00:19.789  1615  1628 W LocationProviderProxy-network: Odd, no component found for service com.android.location.service.v3.NetworkLocationProvider
+12-01 12:00:19.790  1615  1628 W GeocoderProxy: Odd, no component found for service com.android.location.service.GeocodeProvider
+12-01 12:00:19.790  1615  1628 W GeofenceProxy: Odd, no component found for service com.android.location.service.GeofenceProvider
+12-01 12:00:19.790  1615  1628 W ActivityRecognitionProxy: Odd, no component found for service com.android.location.service.ActivityRecognitionProvider
+12-01 12:00:19.791  1841  1841 D CarrierSvcBindHelper: No carrier app for: 0
+12-01 12:00:19.799  1841  1841 D CarrierSvcBindHelper: No carrier app for: 0
+12-01 12:00:19.839  1615  1778 W BackupManagerService: dataChanged but no participant pkg='com.android.launcher3' uid=10014
+12-01 12:00:19.868  1615  1778 W BackupManagerService: dataChanged but no participant pkg='com.android.launcher3' uid=10014
+12-01 12:00:19.925  1615  1701 W BackupManagerService: dataChanged but no participant pkg='com.android.launcher3' uid=10014
+12-01 12:00:19.977  1615  1626 W BackupManagerService: dataChanged but no participant pkg='com.android.launcher3' uid=10014
+12-01 12:00:21.261  2647  2763 D ProfileInstaller: Installing profile for com.madhavp.utilzhub
+12-01 12:00:21.265  2647  2652 I art     : Do partial code cache collection, code=8KB, data=25KB
+12-01 12:00:21.266  2647  2652 I art     : After code cache collection, code=8KB, data=25KB
+12-01 12:00:21.266  2647  2652 I art     : Increasing code cache capacity to 128KB
+12-01 12:00:27.613  1303  1311 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-01 12:00:27.614  1303  1710 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=2000 => granted (308 us)
+12-01 12:00:27.615  1303  1710 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-01 12:00:27.616  2769  2769 D         : HostConnection::get() New Host Connection established 0x72f7a742d4e0, tid 2769
+12-01 12:00:27.868  2772  2772 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 12:00:27.870  2772  2772 D AndroidRuntime: CheckJNI is OFF
+12-01 12:00:27.883  2772  2772 W art     : Unexpected CPU variant for X86 using defaults: x86_64
+12-01 12:00:27.886  2772  2772 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-01 12:00:27.895  2772  2772 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-01 12:00:27.895  2772  2772 E android.os.Debug: failed to load memtrack module: -2
+12-01 12:00:27.895  2772  2772 I Radio-JNI: register_android_hardware_Radio DONE
+12-01 12:00:27.899  2772  2772 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-01 12:00:27.916  1615  1629 W BroadcastQueue: Skipping deliver [background] BroadcastRecord{bae6515 u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{f4ba02a 2772 (unknown name)/2000/u-1 remote:4b680ff}: process crashing
+12-01 12:00:27.922  1615  2070 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:00:28.142  1310  1340 W audio_hw_generic: Not supplying enough data to HAL, expected position 55 , only wrote 0
+12-01 12:00:28.201  1713  1713 W RichInputMethodSubtype: Can't find emoji subtype
+12-01 12:00:28.201  1713  1713 W RichInputMethodSubtype: No input method subtype found; returning dummy subtype: Multi-lingual subtype: android.view.inputmethod.InputMethodSubtype@d78b2ed0, zz
+12-01 12:00:28.225  1713  1713 I EmojiCategory: Last Emoji category id is 8
+12-01 12:00:28.241  1713  1713 W ViewPager: Requested offscreen page limit 0 too small; defaulting to 1
+12-01 12:00:28.244  1713  1713 I LatinIME: Starting input. Cursor position = 0,0
+12-01 12:00:28.257  1303  2399 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-01 12:00:28.259  1713  1713 D         : HostConnection::get() New Host Connection established 0x717fdc40e1c0, tid 1713
+12-01 12:00:28.304  1615  1629 I ActivityManager: Waited long enough for: ServiceRecord{67cebc1 u0 com.android.calendar/.alerts.InitAlarmsService}
+12-01 12:00:28.359  1713  2791 D         : HostConnection::get() New Host Connection established 0x717fdc40e0a0, tid 2791
+12-01 12:00:28.360  1713  2791 I OpenGLRenderer: Initialized EGL, version 1.4
+12-01 12:00:28.360  1713  2791 D OpenGLRenderer: Swap behavior 1
+12-01 12:00:28.361  1713  2791 D EGL_emulation: eglCreateContext: 0x717fd04cc540: maj 3 min 0 rcv 3
+12-01 12:00:28.369  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:28.370  1713  2791 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008cdf
+12-01 12:00:28.370  1713  2791 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008824
+12-01 12:00:28.418  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:28.813  2647  2652 I art     : Do partial code cache collection, code=49KB, data=62KB
+12-01 12:00:28.813  2647  2652 I art     : After code cache collection, code=40KB, data=55KB
+12-01 12:00:28.813  2647  2652 I art     : Increasing code cache capacity to 256KB
+12-01 12:00:29.066  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:29.098  1615  2183 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:00:29.115  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:29.218  1615  1636 I WindowManager: Destroying surface Surface(name=InputMethod) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementInner:429 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop:232 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement:180 com.android.server.wm.WindowManagerService$H.handleMessage:8079 android.os.Handler.dispatchMessage:102 
+12-01 12:00:30.407  1615  2183 D AlarmManagerService: Kernel timezone updated to 0 minutes west of GMT
+12-01 12:00:30.408  1615  1701 D AlarmManagerService: Setting time of day to sec=1796126430
+12-01 12:00:30.002  1615  1701 W AlarmManagerService: Unable to set rtc to 1796126430: No such device
+12-01 12:00:30.010  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:30.142  1615  2071 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@2f127a6 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:30.159  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:31.487  1615  1652 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.android.contacts/.activities.PeopleActivity sel=act=android.intent.action.MAIN cat=[android.intent.category.APP_CONTACTS]}} from uid 1000 on display 0
+12-01 12:00:31.808  1615  1627 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@b1183d attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:31.826  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:32.054  1763  1972 I vol.Events: writeEvent active_stream_changed STREAM_RING
+12-01 12:00:32.054  1763  1972 I vol.Events: writeEvent key STREAM_RING 5
+12-01 12:00:32.057  1763  1763 I vol.Events: writeEvent show_dialog volume_changed keyguard=false
+12-01 12:00:32.098  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:32.548  1615  1636 W ResourceType: Invalid package identifier when getting bag for resource number 0xffffffff
+12-01 12:00:32.549  1763  1763 I vol.Events: writeEvent dismiss_dialog touch_outside
+12-01 12:00:32.550  1763  1972 I vol.Events: writeEvent active_stream_changed UNKNOWN_STREAM_-1
+12-01 12:00:32.622  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:32.623  1615  1778 I WindowManager: Destroying surface Surface(name=VolumeDialog) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-01 12:00:33.125  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@40b857e attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:33.143  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:33.572  1615  1627 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@7b811f5 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:33.599  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:34.377  1763  1763 D PhoneStatusBar: disable: < expand ICONS* alerts SYSTEM_INFO* back home recent clock search quick_settings >
+12-01 12:00:34.427  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:34.470  1615  2071 W VibratorService: Tried to stop vibrating but there is no vibrator device.
+12-01 12:00:34.872  1763  1763 D PhoneStatusBar: disable: < expand icons* alerts system_info* back home recent clock search quick_settings >
+12-01 12:00:34.940  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:34.962  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:35.040  1615  2070 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:00:35.149  1615  1652 E InputDispatcher: Received spurious receive callback for unknown input channel.  fd=178, events=0x1
+12-01 12:00:35.150  1615  1701 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:00:35.151  1615  1778 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:00:35.151  1615  1627 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:00:35.152  1615  1626 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:00:35.152  1615  2071 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@c44d871 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:35.178  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:35.638  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@1d12bc4 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:35.659  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:35.817  1615  1652 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 sel=act=android.intent.action.MAIN cat=[android.intent.category.APP_BROWSER]}} from uid 1000 on display 0
+12-01 12:00:36.656  1615  1778 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@ac00973 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:36.677  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:36.755  1763  1972 I vol.Events: writeEvent active_stream_changed STREAM_RING
+12-01 12:00:36.755  1763  1972 I vol.Events: writeEvent key STREAM_RING 5
+12-01 12:00:36.763  1763  1763 I vol.Events: writeEvent show_dialog volume_changed keyguard=false
+12-01 12:00:36.845  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:36.858  1763  1763 I vol.Events: writeEvent dismiss_dialog touch_outside
+12-01 12:00:36.858  1763  1972 I vol.Events: writeEvent active_stream_changed UNKNOWN_STREAM_-1
+12-01 12:00:36.926  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:36.928  1615  1627 I WindowManager: Destroying surface Surface(name=VolumeDialog) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-01 12:00:36.966  2797  2797 W art     : Unexpected CPU variant for X86 using defaults: x86_64
+12-01 12:00:36.971  1615  1630 I ActivityManager: Start proc 2797:com.android.systemui:screenshot/u0a21 for service com.android.systemui/.screenshot.TakeScreenshotService
+12-01 12:00:36.976  1615  2064 I ActivityManager: Killing 2153:com.android.keychain/1000 (adj 906): empty #17
+12-01 12:00:36.978  1615  2064 I ActivityManager: Killing 1857:com.android.settings:CryptKeeper/1000 (adj 906): empty #18
+12-01 12:00:36.982  1615  2070 D ActivityManager: cleanUpApplicationRecord -- 2153
+12-01 12:00:36.985  2797  2797 W System  : ClassLoader referenced unknown path: /system/priv-app/SystemUI/lib/x86_64
+12-01 12:00:36.995  1303  2399 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=10021 => granted (62 us)
+12-01 12:00:36.996  1303  2399 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-01 12:00:36.997  2797  2797 D         : HostConnection::get() New Host Connection established 0x717fde3f5d00, tid 2797
+12-01 12:00:37.000  2797  2812 E WVMExtractor: Failed to open libwvm.so: dlopen failed: library "libwvm.so" not found
+12-01 12:00:37.004  1321  2750 I MediaPlayerService: MediaPlayerService::getOMX
+12-01 12:00:37.004  2797  2813 I OMXClient: MuxOMX ctor
+12-01 12:00:37.004  1318  1937 I OMXMaster: makeComponentInstance(OMX.google.vorbis.decoder) in mediacodec process
+12-01 12:00:37.017  1615  2183 D ActivityManager: cleanUpApplicationRecord -- 1857
+12-01 12:00:37.039  1303  1710 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-01 12:00:37.067  2797  2817 D         : HostConnection::get() New Host Connection established 0x717fdc446240, tid 2817
+12-01 12:00:37.085  1615  1627 W InputMethodManagerService: Starting input on non-focused client com.android.internal.view.IInputMethodClient$Stub$Proxy@7d31560 (uid=10062 pid=2647)
+12-01 12:00:37.086  2647  2647 W IInputConnectionWrapper: reportFullscreenMode on inexistent InputConnection
+12-01 12:00:37.086  2647  2647 W IInputConnectionWrapper: finishComposingText on inactive InputConnection
+12-01 12:00:37.089  2797  2817 I OpenGLRenderer: Initialized EGL, version 1.4
+12-01 12:00:37.089  2797  2817 D OpenGLRenderer: Swap behavior 1
+12-01 12:00:37.106  2797  2817 D EGL_emulation: eglCreateContext: 0x717fe8777380: maj 3 min 0 rcv 3
+12-01 12:00:37.108  2797  2817 D EGL_emulation: eglMakeCurrent: 0x717fe8777380: ver 3 0 (tinfo 0x717fdc46f040)
+12-01 12:00:37.108  2797  2817 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008cdf
+12-01 12:00:37.109  2797  2817 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008824
+12-01 12:00:37.114  2797  2817 D EGL_emulation: eglMakeCurrent: 0x717fe8777380: ver 3 0 (tinfo 0x717fdc46f040)
+12-01 12:00:37.422  2797  2797 W AudioTrack: AUDIO_OUTPUT_FLAG_FAST denied by client; transfer 4, track 44100 Hz, output 48000 Hz
+12-01 12:00:37.538  2797  2817 D EGL_emulation: eglMakeCurrent: 0x717fe8777380: ver 3 0 (tinfo 0x717fdc46f040)
+12-01 12:00:37.546  1303  1654 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-01 12:00:37.567  1615  2071 I WindowManager: Destroying surface Surface(name=ScreenshotAnimation) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-01 12:00:37.586  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:37.684  2797  2820 D         : HostConnection::get() New Host Connection established 0x717fdc4464e0, tid 2820
+12-01 12:00:38.553  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:38.554  1713  1713 I LatinIME: Starting input. Cursor position = 0,0
+12-01 12:00:38.577  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:38.582  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:38.829  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:38.857  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:38.912  1615  1636 I WindowManager: Destroying surface Surface(name=InputMethod) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementInner:429 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop:232 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement:180 com.android.server.wm.WindowManagerService$H.handleMessage:8079 android.os.Handler.dispatchMessage:102 
+12-01 12:00:39.453  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:39.455  1713  1713 I LatinIME: Starting input. Cursor position = 0,0
+12-01 12:00:39.479  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:39.658  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:39.668  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:39.714  1615  1636 I WindowManager: Destroying surface Surface(name=InputMethod) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementInner:429 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop:232 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement:180 com.android.server.wm.WindowManagerService$H.handleMessage:8079 android.os.Handler.dispatchMessage:102 
+12-01 12:00:39.872  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:39.874  1713  1713 I LatinIME: Starting input. Cursor position = 0,0
+12-01 12:00:39.874  2647  2647 W IInputConnectionWrapper: getSelectedText on inactive InputConnection
+12-01 12:00:39.875  2647  2647 W IInputConnectionWrapper: requestCursorAnchorInfo on inactive InputConnection
+12-01 12:00:39.875  2647  2647 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+12-01 12:00:39.875  1713  1713 E RichInputConnection: Unable to connect to the editor to retrieve text.
+12-01 12:00:39.875  1713  1713 D RichInputConnection: Will try to retrieve text later.
+12-01 12:00:39.876  2647  2647 W IInputConnectionWrapper: getTextBeforeCursor on inactive InputConnection
+12-01 12:00:39.876  1713  1713 E RichInputConnection: Unable to connect to the editor to retrieve text.
+12-01 12:00:39.876  1713  1713 W RichInputConnection: Unable to connect to the editor. Setting caps mode without knowing text.
+12-01 12:00:39.879  1713  1713 I LatinIME: Starting input. Cursor position = -1,-1
+12-01 12:00:39.882  1713  1713 I InputAttributes: InputType.TYPE_NULL is specified
+12-01 12:00:39.889  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:40.488  1615  1778 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:00:41.234  1763  1763 D PhoneStatusBar: disable: < expand ICONS* alerts SYSTEM_INFO* back home recent clock search quick_settings >
+12-01 12:00:41.280  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:41.327  1615  1701 W VibratorService: Tried to stop vibrating but there is no vibrator device.
+12-01 12:00:41.387  1615  2071 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@76ea7a8 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:41.396  1615  2071 I ActivityManager: START u0 {act=android.intent.action.VIEW dat=content://media/external/images/media/11 typ=image/png flg=0x10000000 cmp=com.android.gallery3d/.app.GalleryActivity} from uid 10021 on display 0
+12-01 12:00:41.441  1763  1763 D PhoneStatusBar: disable: < expand icons* alerts system_info* back home recent clock search quick_settings >
+12-01 12:00:41.522  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:41.562  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:42.221  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@1fa2143 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:42.243  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:42.570  1615  2071 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@b01e03e attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:42.593  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:42.955  2455  2501 D InitAlarmsService: Clearing and rescheduling alarms.
+12-01 12:00:42.962  1615  2064 I ActivityManager: Killing 2015:com.android.cellbroadcastreceiver/u0a4 (adj 906): empty #17
+12-01 12:00:43.013  1615  2064 D ActivityManager: cleanUpApplicationRecord -- 2015
+12-01 12:00:44.314  1615  2183 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@e4b3bb5 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:44.343  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:44.394  1615  1652 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 sel=act=android.intent.action.MAIN cat=[android.intent.category.APP_CALCULATOR]}} from uid 1000 on display 0
+12-01 12:00:45.250  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@96f4ad8 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:45.276  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:45.358  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:45.360  1713  1713 I LatinIME: Starting input. Cursor position = 0,0
+12-01 12:00:45.398  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:45.399  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:45.474  1713  1713 I LatinIME: Starting input. Cursor position = -1,-1
+12-01 12:00:45.503  1713  1713 I InputAttributes: InputType.TYPE_NULL is specified
+12-01 12:00:45.515  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:45.531  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:45.630  1615  1636 I WindowManager: Destroying surface Surface(name=InputMethod) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementInner:429 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop:232 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement:180 com.android.server.wm.WindowManagerService$H.handleMessage:8079 android.os.Handler.dispatchMessage:102 
+12-01 12:00:45.816  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@86d51fa attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:45.845  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:45.924  1615  1691 D ConnectivityService: handleLingerComplete for NetworkAgentInfo [MOBILE (LTE) - 100]
+12-01 12:00:45.924  1615  1691 D ConnectivityService: NetworkAgentInfo [MOBILE (LTE) - 100] got DISCONNECTED, was satisfying 3
+12-01 12:00:45.925  1841  2007 D DcNetworkAgent: NetworkAgent: NetworkAgent channel lost
+12-01 12:00:45.926  1841  2007 D DcNetworkAgent: NetworkAgent: DcNetworkAgent: [unwanted]: disconnect apnContext={mApnType=default mState=CONNECTED mWaitingApns={[[ApnSettingV3] T-Mobile US, 1, 310260, epc.tmobile.com, , http://mms.msg.eng.t-mobile.com/mms/wapenc, , , , -1, *, IP, IP, true, 0, 0, 0, false, 0, 0, 0, 0, , , false]} mApnSetting={[ApnSettingV3] T-Mobile US, 1, 310260, epc.tmobile.com, , http://mms.msg.eng.t-mobile.com/mms/wapenc, , , , -1, *, IP, IP, true, 0, 0, 0, false, 0, 0, 0, 0, , , false} mReason=dataDisabled mDataEnabled=false mDependencyMet=true}
+12-01 12:00:45.930  1615  1707 D DnsEventListenerService: Logging 3 results for netId 100
+12-01 12:00:45.958  1322  1589 E Netd    : netlink response contains error (No such file or directory)
+12-01 12:00:46.549  1310  1340 W audio_hw_generic: Not supplying enough data to HAL, expected position 903055 , only wrote 902880
+12-01 12:00:47.264  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:47.265  1713  1713 I LatinIME: Starting input. Cursor position = 0,0
+12-01 12:00:47.295  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:47.378  1615  1627 I ActivityManager: START u0 {flg=0x10800000 cmp=com.android.inputmethod.latin/.permissions.PermissionsActivity (has extras)} from uid 10042 on display 0
+12-01 12:00:47.828  1303  1311 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-01 12:00:47.846  1615  2831 D         : HostConnection::get() New Host Connection established 0x717fcbf835a0, tid 2831
+12-01 12:00:47.849  1615  2831 I OpenGLRenderer: Initialized EGL, version 1.4
+12-01 12:00:47.849  1615  2831 D OpenGLRenderer: Swap behavior 1
+12-01 12:00:47.852  1615  2831 D EGL_emulation: eglCreateContext: 0x717fcf3447a0: maj 3 min 0 rcv 3
+12-01 12:00:47.853  1615  2831 D EGL_emulation: eglMakeCurrent: 0x717fcf3447a0: ver 3 0 (tinfo 0x717fcea27560)
+12-01 12:00:47.854  1615  2831 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008cdf
+12-01 12:00:47.854  1615  2831 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008824
+12-01 12:00:47.862  1615  2831 D EGL_emulation: eglMakeCurrent: 0x717fcf3447a0: ver 3 0 (tinfo 0x717fcea27560)
+12-01 12:00:48.383  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:48.591  1615  2831 D EGL_emulation: eglMakeCurrent: 0x717fcf3447a0: ver 3 0 (tinfo 0x717fcea27560)
+12-01 12:00:48.667  2647  2647 W ViewRootImpl[MainActivity]: Dropping event due to no window focus: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x8, repeatCount=0, eventTime=46495, downTime=46495, deviceId=-1, source=0x101 }
+12-01 12:00:48.668  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=46524, downTime=46524, deviceId=-1, source=0x101 }
+12-01 12:00:48.668  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=46524, downTime=46524, deviceId=-1, source=0x101 }
+12-01 12:00:48.668  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=46524, downTime=46524, deviceId=-1, source=0x101 }
+12-01 12:00:48.668  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=46524, downTime=46524, deviceId=-1, source=0x101 }
+12-01 12:00:48.668  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=46524, downTime=46524, deviceId=-1, source=0x101 }
+12-01 12:00:48.668  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=46524, downTime=46524, deviceId=-1, source=0x101 }
+12-01 12:00:48.668  1615  1615 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 12:00:48.668  1615  1615 W ViewRootImpl[Select input method]: Dropping event due to root view being removed: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=-12.391079, y[0]=504.90332, toolType[0]=TOOL_TYPE_UNKNOWN, buttonState=0, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=46391, downTime=46389, deviceId=0, source=0x1002 }
+12-01 12:00:48.669  1615  1615 W InputEventReceiver: Attempted to finish an input event but the input event receiver has already been disposed.
+12-01 12:00:48.721  1615  1627 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@4ca6f81 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:48.771  1615  1652 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.android.calendar/.AllInOneActivity sel=act=android.intent.action.MAIN cat=[android.intent.category.APP_CALENDAR]}} from uid 1000 on display 0
+12-01 12:00:48.801  1615  1636 I WindowManager: Destroying surface Surface(name=Select input method) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementInner:429 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop:232 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement:180 com.android.server.wm.WindowManagerService$H.handleMessage:8079 android.os.Handler.dispatchMessage:102 
+12-01 12:00:49.700  1310  1341 W audio_hw_generic: Not supplying enough data to HAL, expected position 1204019 , only wrote 1054080
+12-01 12:00:49.828  1615  1626 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:00:50.276  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:50.277  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:50.281  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:50.330  1615  1636 I WindowManager: Destroying surface Surface(name=InputMethod) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementInner:429 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop:232 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement:180 com.android.server.wm.WindowManagerService$H.handleMessage:8079 android.os.Handler.dispatchMessage:102 
+12-01 12:00:50.389  1310  1340 W audio_hw_generic: Not supplying enough data to HAL, expected position 1054149 , only wrote 1054080
+12-01 12:00:50.536  1615  2071 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@73d815f attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:50.565  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:51.032  1615  2070 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@be5640a attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:51.059  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:51.480  1615  2071 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@e8d3af1 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:51.509  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:51.672  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:51.678  1713  1713 I LatinIME: Starting input. Cursor position = 0,0
+12-01 12:00:51.746  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:51.786  1713  1713 I LatinIME: Starting input. Cursor position = -1,-1
+12-01 12:00:51.926  1713  1713 I InputAttributes: InputType.TYPE_NULL is specified
+12-01 12:00:51.942  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:51.992  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:52.039  1615  1636 I WindowManager: Destroying surface Surface(name=InputMethod) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementInner:429 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop:232 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement:180 com.android.server.wm.WindowManagerService$H.handleMessage:8079 android.os.Handler.dispatchMessage:102 
+12-01 12:00:53.040  1615  2183 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@94dd26b attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:53.061  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:53.325  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:53.326  1713  1713 I LatinIME: Starting input. Cursor position = 0,0
+12-01 12:00:53.424  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:54.037  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@c571b3f attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:54.061  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:54.137  1713  1713 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-01 12:00:54.150  1713  2791 D EGL_emulation: eglMakeCurrent: 0x717fd04cc540: ver 3 0 (tinfo 0x717fdc4351e0)
+12-01 12:00:54.221  1615  1636 I WindowManager: Destroying surface Surface(name=InputMethod) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementInner:429 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop:232 com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement:180 com.android.server.wm.WindowManagerService$H.handleMessage:8079 android.os.Handler.dispatchMessage:102 
+12-01 12:00:55.796  1615  2183 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@6e5c0a4 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:55.832  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:57.101  1615  2071 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@101cbd3 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:57.129  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:59.244  1615  1652 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.android.music/.MusicBrowserActivity sel=act=android.intent.action.MAIN cat=[android.intent.category.APP_MUSIC]}} from uid 1000 on display 0
+12-01 12:00:59.451  1615  2183 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:00:59.452  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@4ff380e attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:00:59.477  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:00:59.595  1615  1615 I ActivityManager: Killing 2213:com.android.carrierconfig/u0a3 (adj 906): empty #17
+12-01 12:00:59.610  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:00:59.633  1615  1701 D ActivityManager: cleanUpApplicationRecord -- 2213
+12-01 12:01:00.659  1615  1652 E InputDispatcher: Received spurious receive callback for unknown input channel.  fd=214, events=0x1
+12-01 12:01:00.661  1615  1626 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:00.662  1615  2070 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:00.663  1615  1778 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:00.663  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@b7711c5 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:00.695  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:01:00.964  1310  1340 W audio_hw_generic: Not supplying enough data to HAL, expected position 1561687 , only wrote 1561680
+12-01 12:01:01.226  1615  2183 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@716428 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:01.231  1615  2070 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:01.231  1615  1626 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:01.232  1615  1778 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:01.232  1615  1701 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:01.233  1615  2064 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:01.235  1615  1627 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:01.236  1615  2071 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:01.236  1615  1626 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:01.259  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:01:01.337  1615  1778 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:01:01.545  1763  1763 D PhoneStatusBar: disable: < expand ICONS* alerts SYSTEM_INFO* back home recent clock search quick_settings >
+12-01 12:01:01.579  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:01:01.620  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:01:01.638  1615  2071 W VibratorService: Tried to stop vibrating but there is no vibrator device.
+12-01 12:01:01.647  1763  1763 W ViewRootImpl[StatusBar]: Dropping event due to no window focus: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x8, repeatCount=0, eventTime=59503, downTime=59503, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.687  1763  1763 W ViewRootImpl[StatusBar]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_MENU, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=59504, downTime=59504, deviceId=-1, source=0x101 }
+12-01 12:01:01.714  1615  1626 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@9ee3ae6 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:01.768  1763  1763 D PhoneStatusBar: disable: < expand icons* alerts system_info* back home recent clock search quick_settings >
+12-01 12:01:01.817  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:01:01.825  1763  1983 D EGL_emulation: eglMakeCurrent: 0x717fe0c455a0: ver 3 0 (tinfo 0x717fe0c0c500)
+12-01 12:01:02.308  1615  2070 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@202b47d attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:02.327  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:01:04.603  1615  2071 I ActivityManager: Killing 2346:com.android.quicksearchbox/u0a52 (adj 906): empty #17
+12-01 12:01:04.656  1615  1778 D ActivityManager: cleanUpApplicationRecord -- 2346
+12-01 12:01:04.909  1615  2070 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-01 12:01:04.916  1615  2064 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@829040 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:07.865  1615  1701 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@483251f attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:07.866  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:01:09.529  1615  1701 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:01:09.745  1615  2070 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@da2758 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:09.776  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:01:11.303  1615  2183 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:11.304  1615  2070 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@c1e9917 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:11.304  1615  1778 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:11.305  1615  1627 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:11.306  1615  2071 W InputManager: Input event injection from pid 2772 failed.
+12-01 12:01:11.326  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:01:11.764  1310  1340 W audio_hw_generic: Not supplying enough data to HAL, expected position 2080092 , only wrote 2080080
+12-01 12:01:15.838  1615  2183 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@14e4922 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:15.862  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:01:16.517  2647  2647 W ViewRootImpl[MainActivity]: Dropping event due to no window focus: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x8, repeatCount=0, eventTime=74364, downTime=74364, deviceId=-1, source=0x101 }
+12-01 12:01:16.517  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.517  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.519  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.519  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.519  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.519  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.519  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.519  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.519  2647  2647 W ViewRootImpl[MainActivity]: Cancelling event due to no window focus: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_DPAD_CENTER, scanCode=0, metaState=0, flags=0x28, repeatCount=0, eventTime=74366, downTime=74366, deviceId=-1, source=0x101 }
+12-01 12:01:16.649  1615  2183 W InputMethodManagerService: Window already focused, ignoring focus gain of: com.android.internal.view.IInputMethodClient$Stub$Proxy@6acd4e9 attribute=null, token = android.os.BinderProxy@683be28
+12-01 12:01:16.678  1615  1636 I WindowManager: Destroying surface Surface(name=AtchDlg:com.madhavp.utilzhub/com.madhavp.utilzhub.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-01 12:01:16.741  1615  1627 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.madhavp.utilzhub/.MainActivity} from uid 2000 on display 0
+12-01 12:01:18.110  2772  2772 I art     : System.exit called, status: 0
+12-01 12:01:18.110  2772  2772 I AndroidRuntime: VM exiting with result code 0.
+12-01 12:01:18.242  1303  2399 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-01 12:01:18.249  1303  1311 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-01 12:01:18.251  2856  2856 D         : HostConnection::get() New Host Connection established 0x7ddccce2d4e0, tid 2856

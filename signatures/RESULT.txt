@@ -1,0 +1,11 @@
+build-tools: /usr/local/lib/android/sdk/build-tools/37.0.0
+apksigner_verify_utilz-hub-arm64_rc=0
+zipalign_16k_utilz-hub-arm64_rc=0
+apksigner_verify_utilz-hub-universal_rc=0
+zipalign_16k_utilz-hub-universal_rc=0
+jarsigner_aab_rc=0
+bundletool: https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar
+bundletool_validate_rc=0
+2bff2d2f616cd33143a2b732bce3ab963ea7a948c38b59bb1f15f9a802b451df  signed/utilz-hub-arm64.apk
+83d62ff934dd6418b3e9365bd51757506b9b7b1cfc04adac93d2231739c97241  signed/utilz-hub-universal.apk
+1878e113bcb7d637e9731a3565e2b9dd9f246487d341e012c0ad457c77b0e4f2  signed/utilz-hub.aab

@@ -1,0 +1,6 @@
+install: Success
+    versionCode=2003 minSdk=24 targetSdk=36
+    versionName=3.0.0
+launch: OK pid 2700
+monkey_2000: OK
+crashes_in_logcat: 0

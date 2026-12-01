@@ -29,6 +29,12 @@ class SettingsController extends ChangeNotifier {
     _haptics = p.getBool(_hapticsKey) ?? true;
   }
 
+  /// Re-reads stored values and refreshes listeners (e.g. after a reset).
+  void reload() {
+    load();
+    notifyListeners();
+  }
+
   Future<void> setThemeMode(ThemeMode mode) async {
     if (mode == _themeMode) return;
     _themeMode = mode;

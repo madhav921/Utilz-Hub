@@ -81,8 +81,7 @@ class SettingsScreen extends StatelessWidget {
                 RecentToolsService.revision.value++;
                 CacheService.favouritesRevision.value++;
                 SavedResultsService.revision.value++;
-                settings.load();
-                settings.setThemeMode(ThemeMode.system);
+                settings.reload();
               },
             ),
           ),

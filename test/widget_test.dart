@@ -258,6 +258,18 @@ void main() {
       await tester.pumpAndSettle();
       expect(Prefs.instance.getString('theme_mode'), 'dark');
       expect(Theme.of(tester.element(find.text('Settings'))).brightness, Brightness.dark);
+
+      // Reset everything returns to defaults immediately.
+      HistoryService.record(toolId: 'x', toolName: 'X', data: {'a': '1'});
+      await tester.scrollUntilVisible(find.text('Reset everything'), 200,
+          scrollable: find.byType(Scrollable).last);
+      await tester.tap(find.text('Reset everything'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Erase'));
+      await tester.pumpAndSettle();
+      expect(Prefs.instance.getString('theme_mode'), isNull);
+      expect(HistoryService.all, isEmpty);
+      expect(Theme.of(tester.element(find.text('Settings'))).brightness, Brightness.light);
     });
   });
 

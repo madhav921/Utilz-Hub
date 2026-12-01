@@ -262,7 +262,6 @@ const List<ProfessionCategory> professionCategories = [
     toolIds: [
       'bmi',
       'bsa_calculator',
-      'dosage_calculator',
       'heart_rate_zones',
       'fluid_intake',
       'age',

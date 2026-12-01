@@ -5,7 +5,7 @@ import '../home/tool_router.dart';
 
 /// "My Space" tab — user-managed folders with favourites at the top.
 ///
-/// • **Everyday Essentials** is a built-in favourites folder (max 10 tools).
+/// • **Favourites** — starred tools (also shown on Home).
 /// • Users can create unlimited custom folders and add any tools to them.
 /// • All data persists via [CacheService].
 class MySpaceScreen extends StatefulWidget {
@@ -26,8 +26,15 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
   @override
   void initState() {
     super.initState();
+    CacheService.favouritesRevision.addListener(_loadFavourites);
     _loadFavourites();
     _loadFolders();
+  }
+
+  @override
+  void dispose() {
+    CacheService.favouritesRevision.removeListener(_loadFavourites);
+    super.dispose();
   }
 
   // ── Favourites ──────────────────────────────────────────
@@ -337,7 +344,7 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final favColor = const Color(0xFFEC4899);
+    const favColor = Color(0xFFF59E0B);
 
     return Scaffold(
       appBar: AppBar(
@@ -354,8 +361,8 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
         children: [
           // ── Everyday Essentials Section ──
           _SectionHeader(
-            icon: Icons.favorite,
-            title: 'Everyday Essentials',
+            icon: Icons.star,
+            title: 'Favourites',
             color: favColor,
             trailing: IconButton(
               icon: const Icon(Icons.add_circle_outline),
@@ -366,11 +373,11 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
           ),
           if (_favouritesLoaded && _favouriteTools.isEmpty)
             _EmptyState(
-              icon: Icons.favorite_border,
+              icon: Icons.star_border,
               color: favColor,
-              title: 'Your Favourites',
+              title: 'Your favourites',
               subtitle:
-                  'Tap the ♡ icon on any tool to add it here for quick access.',
+                  'Tap the ☆ star next to any tool to keep it here and on Home.',
             ),
           if (_favouritesLoaded && _favouriteTools.isNotEmpty)
             _ToolGrid(
@@ -443,7 +450,7 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
       builder: (ctx) => AlertDialog(
         title: const Text('Remove Favourite?'),
         content: Text(
-            'Remove "${tool.name}" from Everyday Essentials?'),
+            'Remove "${tool.name}" from favourites?'),
         actions: [
           TextButton(
               onPressed: () => Navigator.pop(ctx),
@@ -531,12 +538,15 @@ class _SectionHeader extends StatelessWidget {
         children: [
           Icon(icon, color: color, size: 22),
           const SizedBox(width: 8),
-          Text(title,
-              style: TextStyle(
-                  fontSize: 17,
-                  fontWeight: FontWeight.bold,
-                  color: color)),
-          const Spacer(),
+          Expanded(
+            child: Text(title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.bold,
+                    color: color)),
+          ),
           if (trailing != null) trailing!,
         ],
       ),

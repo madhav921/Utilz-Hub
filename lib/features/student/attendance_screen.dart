@@ -96,96 +96,28 @@ class _AttendanceScreenState extends State<AttendanceScreen> {
   }
 
   Future<void> _editSubject([AttendanceSubject? existing]) async {
-    final name = TextEditingController(text: existing?.name ?? '');
-    final attended = TextEditingController(text: existing != null ? '${existing.attended}' : '');
-    final held = TextEditingController(text: existing != null ? '${existing.held}' : '');
-    String? error;
-
-    final ok = await showDialog<bool>(
+    final r = await showDialog<({String name, int attended, int held})>(
       context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setLocal) => AlertDialog(
-          title: Text(existing == null ? 'Add subject' : 'Edit subject'),
-          content: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                TextField(
-                  key: const Key('subject_name'),
-                  controller: name,
-                  autofocus: existing == null,
-                  textCapitalization: TextCapitalization.words,
-                  decoration: const InputDecoration(labelText: 'Subject name'),
-                ),
-                const SizedBox(height: 12),
-                Row(
-                  children: [
-                    Expanded(
-                      child: NumField(
-                        controller: attended,
-                        label: 'Attended',
-                        decimal: false,
-                      ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: NumField(controller: held, label: 'Held', decimal: false),
-                    ),
-                  ],
-                ),
-                if (error != null) ...[
-                  const SizedBox(height: 12),
-                  InlineMessage(error!, error: true),
-                ],
-              ],
-            ),
-          ),
-          actions: [
-            TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Cancel')),
-            FilledButton(
-              key: const Key('subject_save'),
-              onPressed: () {
-                final a = int.tryParse(attended.text) ?? 0;
-                final h = int.tryParse(held.text) ?? 0;
-                if (name.text.trim().isEmpty) {
-                  setLocal(() => error = 'Enter a subject name');
-                } else if (a > h) {
-                  setLocal(() => error = 'Attended can’t be more than held');
-                } else {
-                  Navigator.pop(ctx, true);
-                }
-              },
-              child: const Text('Save'),
-            ),
-          ],
-        ),
-      ),
+      builder: (_) => _SubjectDialog(existing: existing),
     );
-
-    if (ok == true) {
-      final a = int.tryParse(attended.text) ?? 0;
-      final h = int.tryParse(held.text) ?? 0;
-      setState(() {
-        if (existing == null) {
-          _subjects.add(AttendanceSubject(
-            id: DateTime.now().microsecondsSinceEpoch.toString(),
-            name: name.text.trim(),
-            attended: a,
-            held: h,
-          ));
-        } else {
-          existing
-            ..name = name.text.trim()
-            ..attended = a
-            ..held = h;
-          _undo.remove(existing.id);
-        }
-      });
-      _persist();
-    }
-    name.dispose();
-    attended.dispose();
-    held.dispose();
+    if (r == null) return;
+    setState(() {
+      if (existing == null) {
+        _subjects.add(AttendanceSubject(
+          id: DateTime.now().microsecondsSinceEpoch.toString(),
+          name: r.name,
+          attended: r.attended,
+          held: r.held,
+        ));
+      } else {
+        existing
+          ..name = r.name
+          ..attended = r.attended
+          ..held = r.held;
+        _undo.remove(existing.id);
+      }
+    });
+    _persist();
   }
 
   Future<void> _delete(AttendanceSubject s) async {
@@ -528,6 +460,85 @@ class _QuickCheckState extends State<_QuickCheck> {
         ),
         const SizedBox(height: 16),
         result ?? const InlineMessage('Enter classes attended and held to see where you stand.'),
+      ],
+    );
+  }
+}
+
+/// Add / edit dialog. Owns its controllers so they outlive the close animation.
+class _SubjectDialog extends StatefulWidget {
+  final AttendanceSubject? existing;
+  const _SubjectDialog({this.existing});
+
+  @override
+  State<_SubjectDialog> createState() => _SubjectDialogState();
+}
+
+class _SubjectDialogState extends State<_SubjectDialog> {
+  late final _name = TextEditingController(text: widget.existing?.name ?? '');
+  late final _attended =
+      TextEditingController(text: widget.existing != null ? '${widget.existing!.attended}' : '');
+  late final _held =
+      TextEditingController(text: widget.existing != null ? '${widget.existing!.held}' : '');
+  String? _error;
+
+  @override
+  void dispose() {
+    _name.dispose();
+    _attended.dispose();
+    _held.dispose();
+    super.dispose();
+  }
+
+  void _save() {
+    final a = int.tryParse(_attended.text) ?? 0;
+    final h = int.tryParse(_held.text) ?? 0;
+    if (_name.text.trim().isEmpty) {
+      setState(() => _error = 'Enter a subject name');
+    } else if (a > h) {
+      setState(() => _error = 'Attended can’t be more than held');
+    } else {
+      Navigator.pop(context, (name: _name.text.trim(), attended: a, held: h));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AlertDialog(
+      title: Text(widget.existing == null ? 'Add subject' : 'Edit subject'),
+      content: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            TextField(
+              key: const Key('subject_name'),
+              controller: _name,
+              autofocus: widget.existing == null,
+              textCapitalization: TextCapitalization.words,
+              decoration: const InputDecoration(labelText: 'Subject name'),
+            ),
+            const SizedBox(height: 12),
+            Row(
+              children: [
+                Expanded(child: NumField(controller: _attended, label: 'Attended', decimal: false)),
+                const SizedBox(width: 12),
+                Expanded(child: NumField(controller: _held, label: 'Held', decimal: false)),
+              ],
+            ),
+            if (_error != null) ...[
+              const SizedBox(height: 12),
+              InlineMessage(_error!, error: true),
+            ],
+          ],
+        ),
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(context), child: const Text('Cancel')),
+        FilledButton(
+          key: const Key('subject_save'),
+          onPressed: _save,
+          child: const Text('Save'),
+        ),
       ],
     );
   }

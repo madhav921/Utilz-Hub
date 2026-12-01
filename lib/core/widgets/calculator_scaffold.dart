@@ -152,7 +152,16 @@ class _CalculatorScaffoldState extends State<CalculatorScaffold> {
               tooltip: 'More',
               onSelected: (v) {
                 if (v == 'copy') _copy();
-                if (v == 'share') ExportService.share(widget.title, widget.exportData!);
+                if (v == 'share') {
+                  final messenger = ScaffoldMessenger.of(context);
+                  ExportService.share(widget.title, widget.exportData!).then((ok) {
+                    if (!ok) {
+                      messenger.showSnackBar(
+                        const SnackBar(content: Text('Sharing unavailable — copied instead')),
+                      );
+                    }
+                  });
+                }
               },
               itemBuilder: (_) => const [
                 PopupMenuItem(

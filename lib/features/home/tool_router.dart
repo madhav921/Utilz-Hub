@@ -64,7 +64,6 @@ import '../calculators/rent_calculator_screen.dart';
 
 // ── New tool screens (Health) ────────────────────────────
 import '../calculators/bsa_calculator_screen.dart';
-import '../calculators/dosage_calculator_screen.dart';
 import '../calculators/heart_rate_zones_screen.dart';
 import '../calculators/fluid_intake_screen.dart';
 
@@ -319,8 +318,6 @@ class ToolRouter {
       // ── Health (new) ────────────────────────────────────
       case 'bsa_calculator':
         return BsaCalculatorScreen(categoryColor: color);
-      case 'dosage_calculator':
-        return DosageCalculatorScreen(categoryColor: color);
       case 'heart_rate_zones':
         return HeartRateZonesScreen(categoryColor: color);
       case 'fluid_intake':

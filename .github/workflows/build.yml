@@ -44,7 +44,9 @@ jobs:
         run: flutter --version | tee out/logs/flutter_version.txt
 
       - name: Pub get
-        run: flutter pub get 2>&1 | tee out/logs/pub_get.txt
+        run: |
+          flutter pub get 2>&1 | tee out/logs/pub_get.txt
+          cp pubspec.lock out/pubspec.lock
 
       - name: Analyze
         id: analyze

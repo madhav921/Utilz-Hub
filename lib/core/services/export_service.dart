@@ -1,8 +1,11 @@
+import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
-import 'package:share_plus/share_plus.dart';
 
-/// Formats results as plain text and hands them to the system share sheet.
+/// Formats results as plain text and opens the Android share sheet
+/// (a tiny native call — no share plugin needed).
 class ExportService {
+  static const _channel = MethodChannel('com.utilzhub/shortcuts');
+
   static String buildText(String title, Map<String, String> data) {
     final buf = StringBuffer()
       ..writeln(title)
@@ -16,7 +19,17 @@ class ExportService {
     return buf.toString();
   }
 
-  static Future<void> share(String title, Map<String, String> data) async {
-    await Share.share(buildText(title, data), subject: 'Utilz Hub — $title');
+  /// Returns false if sharing isn't available (falls back to clipboard).
+  static Future<bool> share(String title, Map<String, String> data) async {
+    final text = buildText(title, data);
+    try {
+      final ok = await _channel.invokeMethod<bool>('shareText', {
+        'text': text,
+        'subject': 'Utilz Hub — $title',
+      });
+      if (ok == true) return true;
+    } catch (_) {}
+    await Clipboard.setData(ClipboardData(text: text));
+    return false;
   }
 }

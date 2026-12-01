@@ -84,8 +84,9 @@ void main() {
         // Type valid numbers, then junk, into the visible text fields.
         for (final input in ['12', '.', '-', '7.5']) {
           final fields = find.byType(EditableText);
-          final count = fields.evaluate().length;
-          for (var i = 0; i < count && i < 12; i++) {
+          for (var i = 0; i < 12; i++) {
+            // Re-query each time: input can add or remove fields.
+            if (i >= fields.evaluate().length) break;
             final f = fields.at(i);
             await tester.ensureVisible(f);
             await tester.enterText(f, input);

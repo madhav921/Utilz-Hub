@@ -630,13 +630,6 @@ final List<ToolCategory> defaultCategories = [
         type: ToolType.calculator,
       ),
       Tool(
-        id: 'dosage_calculator',
-        name: 'Dosage Calculator',
-        icon: Icons.medication,
-        description: 'Drug dose by body weight',
-        type: ToolType.calculator,
-      ),
-      Tool(
         id: 'heart_rate_zones',
         name: 'Heart Rate Zones',
         icon: Icons.monitor_heart,

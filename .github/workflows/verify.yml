@@ -1,0 +1,113 @@
+name: Verify signed release
+
+on:
+  push:
+    branches: [release-verify]
+
+permissions:
+  contents: write
+
+jobs:
+  signatures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Official signature, alignment and bundle checks
+        run: |
+          set +e
+          mkdir -p result
+          AAB=$(ls signed/*.aab)
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          echo "build-tools: $BT" > result/RESULT.txt
+          for APK in signed/*.apk; do
+            n=$(basename "$APK" .apk)
+            $BT/apksigner verify --verbose --print-certs "$APK" > result/apksigner_$n.txt 2>&1
+            echo "apksigner_verify_${n}_rc=$?" >> result/RESULT.txt
+            $BT/zipalign -c -P 16 -v 4 "$APK" > result/zipalign_$n.txt 2>&1
+            echo "zipalign_16k_${n}_rc=$?" >> result/RESULT.txt
+            $BT/aapt2 dump badging "$APK" > result/badging_$n.txt 2>&1
+          done
+          jarsigner -verify -verbose -certs "$AAB" > result/jarsigner_aab.txt 2>&1
+          echo "jarsigner_aab_rc=$?" >> result/RESULT.txt
+          URL=$(curl -s https://api.github.com/repos/google/bundletool/releases/latest | grep -o 'https://[^"]*bundletool-all[^"]*\.jar' | head -1)
+          curl -sL -o bt.jar "$URL"
+          echo "bundletool: $URL" >> result/RESULT.txt
+          java -jar bt.jar validate --bundle "$AAB" > result/bundletool_validate.txt 2>&1
+          echo "bundletool_validate_rc=$?" >> result/RESULT.txt
+          java -jar bt.jar dump manifest --bundle "$AAB" > result/aab_manifest.xml 2>&1
+          # Estimated Play download size per device (needs any key just to build the APK set)
+          keytool -genkeypair -keystore tmp.jks -storepass android -keypass android -alias tmp \
+                  -keyalg RSA -keysize 2048 -validity 1 -dname CN=tmp > /dev/null 2>&1
+          java -jar bt.jar build-apks --bundle "$AAB" --output app.apks --ks tmp.jks \
+               --ks-pass pass:android --ks-key-alias tmp --key-pass pass:android > result/build_apks.txt 2>&1
+          java -jar bt.jar get-size total --apks app.apks > result/download_size.txt 2>&1
+          java -jar bt.jar get-size total --apks app.apks --dimensions ABI > result/download_size_by_abi.txt 2>&1
+          sha256sum signed/* >> result/RESULT.txt
+          cat result/RESULT.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signatures
+          path: result
+
+  device:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - api: 24
+            target: default
+            apk: utilz-hub-universal
+          - api: 35
+            target: google_apis
+            apk: utilz-hub-arm64
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install & run the signed APK
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
+          arch: x86_64
+          profile: pixel_2
+          disable-animations: true
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: bash verify_device.sh ${{ matrix.api }} ${{ matrix.apk }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: device-${{ matrix.api }}
+          path: result
+
+  publish:
+    needs: [signatures, device]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: payload
+      - name: Commit results to verify-results
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd payload
+          echo "signatures=${{ needs.signatures.result }} device=${{ needs.device.result }} sha=${{ github.sha }}" > STATUS.txt
+          git init -q -b verify-results
+          git config user.name ci-bot; git config user.email ci-bot@users.noreply.github.com
+          git add -A; git commit -q -m "verify ${{ github.sha }}"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" verify-results

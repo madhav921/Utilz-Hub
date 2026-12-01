@@ -1,353 +1,334 @@
-import 'dart:math';
 import 'package:flutter/material.dart';
+
 import '../../core/models/tool_category.dart';
 import '../../core/services/cache_service.dart';
-import '../../core/widgets/live_badge.dart';
-import '../../app/theme_provider.dart';
-import '../saved/saved_results_screen.dart';
+import '../../core/services/history_service.dart';
+import '../professions/professions_screen.dart';
+import '../settings/settings_screen.dart';
 import 'category_screen.dart';
+import 'tool_router.dart';
 
-/// Home screen showing tool categories in a reorderable grid.
-///
-/// Categories can be long-pressed to enter jiggle-reorder mode.
-/// Hidden categories (Engineering, Digital) are only accessible
-/// through the Professions tab.
-class HomeScreen extends StatefulWidget {
-  final ThemeProvider themeProvider;
+/// Order of categories on the home screen (student-first).
+const homeCategoryOrder = [
+  'student',
+  'math',
+  'converters',
+  'geometry',
+  'time_date',
+  'finance',
+  'business',
+  'everyday',
+  'health',
+  'engineering',
+  'digital',
+  'real_estate',
+];
 
-  const HomeScreen({super.key, required this.themeProvider});
+/// Quick-access grid on the home screen.
+const studentQuickToolIds = [
+  'scientific_calculator',
+  'attendance',
+  'marks_grades',
+  'gpa_cgpa',
+  'equation_solver',
+  'statistics',
+  'length',
+  'study_timer',
+];
 
-  @override
-  State<HomeScreen> createState() => _HomeScreenState();
+List<ToolCategory> get homeCategories {
+  final byId = {for (final c in defaultCategories) c.id: c};
+  return [
+    for (final id in homeCategoryOrder)
+      if (byId[id] != null && byId[id]!.showOnHome) byId[id]!,
+  ];
 }
 
-class _HomeScreenState extends State<HomeScreen>
-    with TickerProviderStateMixin {
-  late AnimationController _animController;
-  late AnimationController _jiggle;
-  late List<ToolCategory> _categories;
-  bool _editMode = false;
-
-  @override
-  void initState() {
-    super.initState();
-    _categories = defaultCategories.where((c) => c.showOnHome).toList();
-    _animController = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 600),
-    )..forward();
-    _jiggle = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 300),
-    );
-    _loadCategoryOrder();
-  }
-
-  @override
-  void dispose() {
-    _animController.dispose();
-    _jiggle.dispose();
-    super.dispose();
-  }
-
-  Future<void> _loadCategoryOrder() async {
-    final order = await CacheService.loadCategoryOrder();
-    if (order != null && order.isNotEmpty) {
-      final visible = defaultCategories.where((c) => c.showOnHome).toList();
-      final map = {for (final c in visible) c.id: c};
-      final reordered = <ToolCategory>[];
-      for (final id in order) {
-        if (map.containsKey(id)) reordered.add(map.remove(id)!);
-      }
-      reordered.addAll(map.values); // add any new categories at the end
-      if (mounted) setState(() => _categories = reordered);
-    }
-  }
-
-  Future<void> _saveCategoryOrder() async {
-    await CacheService.saveCategoryOrder(
-      _categories.map((c) => c.id).toList(),
-    );
-  }
-
-  // ── Search ──────────────────────────────────────────────
-  void _openSearch() {
-    showSearch(context: context, delegate: _ToolSearchDelegate());
-  }
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: const Text('All-in-One Toolbox'),
-        centerTitle: true,
+        title: const Text('Utilz Hub'),
         actions: [
           IconButton(
-            icon: const Icon(Icons.bookmark_outline),
-            tooltip: 'Saved results',
+            key: const Key('open_settings'),
+            tooltip: 'Settings',
+            icon: const Icon(Icons.settings_outlined),
             onPressed: () => Navigator.push(
               context,
-              MaterialPageRoute(builder: (_) => const SavedResultsScreen()),
+              MaterialPageRoute(builder: (_) => const SettingsScreen()),
             ),
-          ),
-          if (_editMode)
-            TextButton(
-              onPressed: _exitEditMode,
-              child: const Text('Done',
-                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
-            ),
-          IconButton(
-            icon: const Icon(Icons.search),
-            tooltip: 'Search tools',
-            onPressed: _openSearch,
-          ),
-          PopupMenuButton<AppThemeMode>(
-            icon: const Icon(Icons.palette_outlined),
-            tooltip: 'Theme',
-            onSelected: (m) => widget.themeProvider.setTheme(m),
-            itemBuilder: (_) => const [
-              PopupMenuItem(
-                value: AppThemeMode.dark,
-                child: Row(children: [
-                  Icon(Icons.dark_mode),
-                  SizedBox(width: 8),
-                  Text('Dark'),
-                ]),
-              ),
-              PopupMenuItem(
-                value: AppThemeMode.light,
-                child: Row(children: [
-                  Icon(Icons.light_mode),
-                  SizedBox(width: 8),
-                  Text('Light'),
-                ]),
-              ),
-              PopupMenuItem(
-                value: AppThemeMode.ocean,
-                child: Row(children: [
-                  Icon(Icons.water),
-                  SizedBox(width: 8),
-                  Text('Ocean'),
-                ]),
-              ),
-            ],
           ),
         ],
       ),
-      body: _buildGrid(theme),
-    );
-  }
-
-  // ── Jiggle mode helpers ──────────────────────────────────
-  void _enterEditMode() {
-    setState(() => _editMode = true);
-    _jiggle.repeat(reverse: true);
-  }
-
-  void _exitEditMode() {
-    _jiggle.stop();
-    _jiggle.value = 0;
-    setState(() => _editMode = false);
-    _saveCategoryOrder();
-  }
-
-  // ── Category grid ───────────────────────────────────────
-  Widget _buildGrid(ThemeData theme) {
-    return GridView.builder(
-      padding: const EdgeInsets.all(10),
-      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-        crossAxisCount: 2,
-        childAspectRatio: 1.45,
-        crossAxisSpacing: 10,
-        mainAxisSpacing: 10,
-      ),
-      itemCount: _categories.length,
-      itemBuilder: (context, index) {
-        final cat = _categories[index];
-        final delay = index * 0.08;
-
-        Widget card = _CategoryCard(
-          category: cat,
-          onTap: () => _openCategory(cat),
-          onLongPress: _enterEditMode,
-        );
-
-        // ── Jiggle mode: animate + draggable ──
-        if (_editMode) {
-          card = AnimatedBuilder(
-            animation: _jiggle,
-            builder: (_, child) {
-              final angle =
-                  sin((_jiggle.value * 2 - 1) * pi) * 0.025 *
-                  (index.isEven ? 1 : -1);
-              return Transform.rotate(angle: angle, child: child);
-            },
-            child: DragTarget<int>(
-              onAcceptWithDetails: (details) {
-                setState(() {
-                  final old = details.data;
-                  final item = _categories.removeAt(old);
-                  _categories.insert(index, item);
-                });
-              },
-              builder: (ctx, cand, rej) {
-                return LongPressDraggable<int>(
-                  data: index,
-                  feedback: Material(
-                    elevation: 8,
-                    borderRadius: BorderRadius.circular(14),
-                    child: SizedBox(
-                      width: MediaQuery.of(context).size.width / 2 - 20,
-                      height: 110,
-                      child: _CategoryCard(
-                        category: cat,
-                        onTap: () {},
-                        onLongPress: () {},
-                      ),
-                    ),
+      body: ListView(
+        key: const Key('home_list'),
+        padding: const EdgeInsets.only(bottom: 24),
+        children: [
+          // ── Search ─────────────────────────────────────
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+            child: Material(
+              color: theme.inputDecorationTheme.fillColor,
+              borderRadius: BorderRadius.circular(14),
+              child: InkWell(
+                key: const Key('home_search'),
+                borderRadius: BorderRadius.circular(14),
+                onTap: () => showSearch(context: context, delegate: ToolSearchDelegate()),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+                  child: Row(
+                    children: [
+                      Icon(Icons.search, color: theme.colorScheme.onSurfaceVariant),
+                      const SizedBox(width: 10),
+                      Text('Search ${allToolsById.length} tools',
+                          style: TextStyle(color: theme.colorScheme.onSurfaceVariant)),
+                    ],
                   ),
-                  childWhenDragging: Opacity(opacity: 0.3, child: card),
-                  child: card,
-                );
-              },
-            ),
-          );
-          return card;
-        }
-
-        // ── Normal mode: fade / slide entry ──
-        return FadeTransition(
-          opacity: Tween<double>(begin: 0, end: 1).animate(
-            CurvedAnimation(
-              parent: _animController,
-              curve: Interval(delay.clamp(0.0, 0.8), 1.0,
-                  curve: Curves.easeOut),
-            ),
-          ),
-          child: SlideTransition(
-            position:
-                Tween<Offset>(begin: const Offset(0, 0.15), end: Offset.zero)
-                    .animate(
-              CurvedAnimation(
-                parent: _animController,
-                curve: Interval(delay.clamp(0.0, 0.8), 1.0,
-                    curve: Curves.easeOut),
+                ),
               ),
             ),
-            child: _CategoryCard(
-              category: cat,
-              onTap: () => _openCategory(cat),
-              onLongPress: _enterEditMode,
+          ),
+
+          // ── Student essentials ─────────────────────────
+          _SectionHeader(
+            title: 'Student essentials',
+            action: 'All',
+            onAction: () => _openCategory(context, 'student'),
+          ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            child: GridView.count(
+              crossAxisCount: 4,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              childAspectRatio: 0.86,
+              children: [
+                for (final id in studentQuickToolIds)
+                  if (allToolsById[id] != null) _QuickTool(tool: allToolsById[id]!),
+              ],
             ),
           ),
-        );
-      },
+
+          // ── Favourites ─────────────────────────────────
+          ValueListenableBuilder<int>(
+            valueListenable: CacheService.favouritesRevision,
+            builder: (context, _, __) => _ToolStrip(
+              title: 'Favourites',
+              ids: CacheService.favouritesNow,
+            ),
+          ),
+
+          // ── Recent ─────────────────────────────────────
+          ValueListenableBuilder<int>(
+            valueListenable: RecentToolsService.revision,
+            builder: (context, _, __) => _ToolStrip(
+              title: 'Recently used',
+              ids: RecentToolsService.ids,
+            ),
+          ),
+
+          // ── Categories ─────────────────────────────────
+          const _SectionHeader(title: 'All tools'),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            child: Card(
+              child: Column(
+                children: [
+                  for (final cat in homeCategories) ...[
+                    _CategoryTile(category: cat),
+                    if (cat != homeCategories.last) const Divider(height: 1, indent: 72),
+                  ],
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            child: Card(
+              child: ListTile(
+                leading: const CircleAvatar(child: Icon(Icons.badge_outlined)),
+                title: const Text('Browse by role'),
+                subtitle: const Text('Tools grouped for school, college & professions'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => const ProfessionsScreen()),
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 
-  void _openCategory(ToolCategory cat) {
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (_) => CategoryScreen(category: cat),
+  static void _openCategory(BuildContext context, String id) {
+    final cat = defaultCategories.firstWhere((c) => c.id == id);
+    Navigator.push(context, MaterialPageRoute(builder: (_) => CategoryScreen(category: cat)));
+  }
+}
+
+class _SectionHeader extends StatelessWidget {
+  final String title;
+  final String? action;
+  final VoidCallback? onAction;
+  const _SectionHeader({required this.title, this.action, this.onAction});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 12, 8, 6),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text(title,
+                style: Theme.of(context)
+                    .textTheme
+                    .titleSmall
+                    ?.copyWith(fontWeight: FontWeight.w700, letterSpacing: 0.2)),
+          ),
+          if (action != null)
+            TextButton(onPressed: onAction, child: Text(action!)),
+        ],
       ),
     );
   }
 }
 
-// ═══════════════════════════════════════════════════════════
-// Category card widget
-// ═══════════════════════════════════════════════════════════
-
-class _CategoryCard extends StatelessWidget {
-  final ToolCategory category;
-  final VoidCallback onTap;
-  final VoidCallback onLongPress;
-
-  const _CategoryCard({
-    required this.category,
-    required this.onTap,
-    required this.onLongPress,
-  });
+class _QuickTool extends StatelessWidget {
+  final Tool tool;
+  const _QuickTool({required this.tool});
 
   @override
   Widget build(BuildContext context) {
-    final hasLive = category.tools.any((t) => t.isLive);
-
-    return GestureDetector(
-      onTap: onTap,
-      onLongPress: onLongPress,
-      child: Card(
-        elevation: 2,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-        child: Container(
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(14),
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [
-                category.color.withValues(alpha: 0.15),
-                category.color.withValues(alpha: 0.05),
-              ],
+    final color = categoryForTool(tool.id)?.color ?? Theme.of(context).colorScheme.primary;
+    return InkWell(
+      key: Key('quick_${tool.id}'),
+      borderRadius: BorderRadius.circular(14),
+      onTap: () => ToolRouter.open(context, tool),
+      child: Padding(
+        padding: const EdgeInsets.all(4),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Container(
+              width: 52,
+              height: 52,
+              decoration: BoxDecoration(
+                color: color.withValues(alpha: 0.12),
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: Icon(tool.icon, color: color, size: 26),
             ),
-          ),
-          padding: const EdgeInsets.all(12),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  Icon(category.icon, color: category.color, size: 28),
-                  const Spacer(),
-                  if (hasLive) const LiveBadge(),
-                ],
-              ),
-              const Spacer(),
-              Text(
-                category.name,
-                style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.bold,
-                  color: category.color,
-                ),
-              ),
-              const SizedBox(height: 1),
-              Text(
-                '${category.tools.length} tools',
-                style: TextStyle(
-                  fontSize: 11,
-                  color: Theme.of(context).textTheme.bodySmall?.color,
-                ),
-              ),
-            ],
-          ),
+            const SizedBox(height: 6),
+            Text(
+              _shortName(tool.name),
+              textAlign: TextAlign.center,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w600, height: 1.15),
+            ),
+          ],
         ),
       ),
     );
   }
+
+  static String _shortName(String name) => switch (name) {
+        'Scientific Calculator' => 'Calculator',
+        'Attendance Tracker' => 'Attendance',
+        'Equation Solver' => 'Equations',
+        'Length' => 'Unit Converter',
+        _ => name,
+      };
 }
 
-// ═══════════════════════════════════════════════════════════
-// Global tool search delegate
-// ═══════════════════════════════════════════════════════════
-
-class _ToolSearchDelegate extends SearchDelegate<Tool?> {
-  @override
-  List<Widget> buildActions(BuildContext context) {
-    return [
-      IconButton(icon: const Icon(Icons.clear), onPressed: () => query = ''),
-    ];
-  }
+/// Horizontal list of tool chips (favourites / recents). Hidden when empty.
+class _ToolStrip extends StatelessWidget {
+  final String title;
+  final List<String> ids;
+  const _ToolStrip({required this.title, required this.ids});
 
   @override
-  Widget buildLeading(BuildContext context) {
-    return IconButton(
-      icon: const Icon(Icons.arrow_back),
-      onPressed: () => close(context, null),
+  Widget build(BuildContext context) {
+    final tools = [for (final id in ids) if (allToolsById[id] != null) allToolsById[id]!];
+    if (tools.isEmpty) return const SizedBox.shrink();
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        _SectionHeader(title: title),
+        SizedBox(
+          height: 44,
+          child: ListView.separated(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            itemCount: tools.length,
+            separatorBuilder: (_, __) => const SizedBox(width: 8),
+            itemBuilder: (context, i) {
+              final t = tools[i];
+              final color = categoryForTool(t.id)?.color;
+              return ActionChip(
+                avatar: Icon(t.icon, size: 18, color: color),
+                label: Text(t.name),
+                onPressed: () => ToolRouter.open(context, t),
+              );
+            },
+          ),
+        ),
+      ],
     );
   }
+}
+
+class _CategoryTile extends StatelessWidget {
+  final ToolCategory category;
+  const _CategoryTile({required this.category});
+
+  @override
+  Widget build(BuildContext context) {
+    return ListTile(
+      key: Key('category_${category.id}'),
+      leading: Container(
+        width: 40,
+        height: 40,
+        decoration: BoxDecoration(
+          color: category.color.withValues(alpha: 0.12),
+          borderRadius: BorderRadius.circular(12),
+        ),
+        child: Icon(category.icon, color: category.color, size: 22),
+      ),
+      title: Text(category.name, style: const TextStyle(fontWeight: FontWeight.w600)),
+      subtitle: Text('${category.tools.length} tools'),
+      trailing: const Icon(Icons.chevron_right),
+      onTap: () => Navigator.push(
+        context,
+        MaterialPageRoute(builder: (_) => CategoryScreen(category: category)),
+      ),
+    );
+  }
+}
+
+/// Global tool search (name, description or category).
+class ToolSearchDelegate extends SearchDelegate<Tool?> {
+  ToolSearchDelegate() : super(searchFieldLabel: 'Search tools');
+
+  @override
+  List<Widget> buildActions(BuildContext context) => [
+        if (query.isNotEmpty)
+          IconButton(icon: const Icon(Icons.clear), onPressed: () => query = ''),
+      ];
+
+  @override
+  Widget buildLeading(BuildContext context) => IconButton(
+        icon: const Icon(Icons.arrow_back),
+        onPressed: () => close(context, null),
+      );
 
   @override
   Widget buildResults(BuildContext context) => _results(context);
@@ -355,56 +336,49 @@ class _ToolSearchDelegate extends SearchDelegate<Tool?> {
   @override
   Widget buildSuggestions(BuildContext context) => _results(context);
 
-  Widget _results(BuildContext context) {
-    final q = query.toLowerCase();
-    final results = <({Tool tool, ToolCategory category})>[];
-
+  static List<(Tool, ToolCategory)> search(String query) {
+    final q = query.trim().toLowerCase();
+    final out = <(Tool, ToolCategory)>[];
     for (final cat in defaultCategories) {
       for (final tool in cat.tools) {
-        if (tool.name.toLowerCase().contains(q) ||
-            tool.description.toLowerCase().contains(q)) {
-          results.add((tool: tool, category: cat));
+        if (q.isEmpty ||
+            tool.name.toLowerCase().contains(q) ||
+            tool.description.toLowerCase().contains(q) ||
+            cat.name.toLowerCase().contains(q)) {
+          out.add((tool, cat));
         }
       }
     }
+    // Name matches first.
+    out.sort((a, b) {
+      final an = a.$1.name.toLowerCase().contains(q) ? 0 : 1;
+      final bn = b.$1.name.toLowerCase().contains(q) ? 0 : 1;
+      return an.compareTo(bn);
+    });
+    return out;
+  }
 
+  Widget _results(BuildContext context) {
+    final results = search(query);
     if (results.isEmpty) {
       return const Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Icon(Icons.search_off, size: 64, color: Colors.grey),
-            SizedBox(height: 16),
-            Text('No tools found',
-                style: TextStyle(fontSize: 18, color: Colors.grey)),
-          ],
+        child: Padding(
+          padding: EdgeInsets.all(32),
+          child: Text('No tools found', style: TextStyle(fontSize: 16)),
         ),
       );
     }
-
     return ListView.builder(
       itemCount: results.length,
       itemBuilder: (context, i) {
-        final r = results[i];
+        final (tool, cat) = results[i];
         return ListTile(
-          leading: CircleAvatar(
-            backgroundColor: r.category.color.withValues(alpha: 0.2),
-            child: Icon(r.tool.icon, color: r.category.color),
-          ),
-          title: Text(r.tool.name),
-          subtitle: Text(r.tool.description),
-          trailing: r.tool.isLive ? const LiveBadge() : null,
+          leading: Icon(tool.icon, color: cat.color),
+          title: Text(tool.name),
+          subtitle: Text(tool.description, maxLines: 1, overflow: TextOverflow.ellipsis),
           onTap: () {
-            close(context, r.tool);
-            Navigator.push(
-              context,
-              MaterialPageRoute(
-                builder: (_) => CategoryScreen.openTool(
-                  category: r.category,
-                  toolId: r.tool.id,
-                ),
-              ),
-            );
+            close(context, tool);
+            ToolRouter.open(context, tool);
           },
         );
       },

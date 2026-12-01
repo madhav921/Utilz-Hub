@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import '../../core/models/profession_category.dart';
 import '../../core/models/tool_category.dart';
 import '../../core/services/cache_service.dart';
-import '../../core/widgets/live_badge.dart';
 import '../home/tool_router.dart';
 
 /// Shows the list of tools for a single profession.
@@ -52,7 +51,7 @@ class _ProfessionToolsScreenState extends State<ProfessionToolsScreen> {
     } else if (_favouriteIds.length >= CacheService.maxFavourites) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Maximum 10 favourites reached')),
+        SnackBar(content: Text('Maximum ${CacheService.maxFavourites} favourites reached')),
       );
       return;
     }
@@ -183,12 +182,7 @@ class _ToolTile extends StatelessWidget {
         borderRadius: BorderRadius.circular(12),
         child: InkWell(
           borderRadius: BorderRadius.circular(12),
-          onTap: () => Navigator.push(
-            context,
-            MaterialPageRoute(
-              builder: (_) => ToolRouter.getScreen(tool, color),
-            ),
-          ),
+          onTap: () => ToolRouter.open(context, tool),
           child: Padding(
             padding:
                 const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
@@ -210,10 +204,6 @@ class _ToolTile extends StatelessWidget {
                               ),
                             ),
                           ),
-                          if (tool.isLive) ...[
-                            const SizedBox(width: 6),
-                            const LiveBadge(),
-                          ],
                         ],
                       ),
                       const SizedBox(height: 2),

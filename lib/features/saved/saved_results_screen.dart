@@ -10,7 +10,9 @@ import '../home/tool_router.dart';
 /// Results are grouped by category, sorted newest-first.
 /// Each card can be expanded to see full data, exported, or deleted.
 class SavedResultsScreen extends StatefulWidget {
-  const SavedResultsScreen({super.key});
+  /// When true only the body is built (used inside the History tab).
+  final bool embedded;
+  const SavedResultsScreen({super.key, this.embedded = false});
 
   @override
   State<SavedResultsScreen> createState() => _SavedResultsScreenState();
@@ -24,11 +26,17 @@ class _SavedResultsScreenState extends State<SavedResultsScreen> {
   @override
   void initState() {
     super.initState();
+    SavedResultsService.revision.addListener(_load);
     _load();
   }
 
+  @override
+  void dispose() {
+    SavedResultsService.revision.removeListener(_load);
+    super.dispose();
+  }
+
   Future<void> _load() async {
-    setState(() => _loading = true);
     final results = await SavedResultsService.loadAll();
     if (!mounted) return;
     setState(() {
@@ -57,22 +65,13 @@ class _SavedResultsScreenState extends State<SavedResultsScreen> {
   }
 
   void _editResult(SavedResult result) {
-    // Look up the tool and navigate to its screen
-    final tool = allToolsById[result.toolId];
-    if (tool == null) {
+    if (!allToolsById.containsKey(result.toolId)) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Tool not found')),
       );
       return;
     }
-    final cat = categoryForTool(result.toolId);
-    final color = cat?.color ?? Colors.blueGrey;
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (_) => ToolRouter.getScreen(tool, color),
-      ),
-    );
+    ToolRouter.openById(context, result.toolId);
   }
 
   Future<void> _clearAll() async {
@@ -101,6 +100,12 @@ class _SavedResultsScreenState extends State<SavedResultsScreen> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final body = _loading
+        ? const Center(child: CircularProgressIndicator())
+        : _results.isEmpty
+            ? _buildEmptyState()
+            : _buildContent(theme);
+    if (widget.embedded) return body;
 
     return Scaffold(
       appBar: AppBar(
@@ -114,11 +119,7 @@ class _SavedResultsScreenState extends State<SavedResultsScreen> {
             ),
         ],
       ),
-      body: _loading
-          ? const Center(child: CircularProgressIndicator())
-          : _results.isEmpty
-              ? _buildEmptyState()
-              : _buildContent(theme),
+      body: body,
     );
   }
 
@@ -253,18 +254,14 @@ class _ResultCard extends StatelessWidget {
                   children: [
                     TextButton.icon(
                       icon: const Icon(Icons.edit_outlined, size: 18),
-                      label: const Text('Edit'),
+                      label: const Text('Open'),
                       onPressed: onEdit,
                     ),
                     const SizedBox(width: 8),
                     TextButton.icon(
                       icon: const Icon(Icons.share_outlined, size: 18),
                       label: const Text('Share'),
-                      onPressed: () => ExportService.export(
-                        title: result.toolName,
-                        data: result.data,
-                        format: ExportFormat.share,
-                      ),
+                      onPressed: () => ExportService.share(result.toolName, result.data),
                     ),
                     const SizedBox(width: 8),
                     TextButton.icon(

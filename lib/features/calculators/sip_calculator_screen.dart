@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 import 'dart:math' as math;
 
 class SIPCalculatorScreen extends StatefulWidget {
@@ -23,17 +24,23 @@ class _SIPCalculatorScreenState extends State<SIPCalculatorScreen> {
   }
   double get _estimatedReturns => _futureValue - _totalInvestment;
 
+  Map<String, String> get _exportData => {
+        'Monthly investment': '₹${_monthlyInvestment.toStringAsFixed(0)}',
+        'Expected return': '${_expectedReturn.toStringAsFixed(1)}%',
+        'Period': '${_timePeriod.toStringAsFixed(0)} years',
+        'Invested': '₹${_totalInvestment.toStringAsFixed(0)}',
+        'Est. returns': '₹${_estimatedReturns.toStringAsFixed(0)}',
+        'Future value': '₹${_futureValue.toStringAsFixed(0)}',
+      };
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('SIP Calculator'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
+    return CalculatorScaffold(
+      title: 'SIP Calculator',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Column(
           children: [
             Card(
               color: widget.categoryColor.withValues(alpha: 0.1),
@@ -101,7 +108,7 @@ class _SIPCalculatorScreenState extends State<SIPCalculatorScreen> {
             ),
           ],
         ),
-      ),
+      ],
     );
   }
 

@@ -1,23 +1,25 @@
-name: all_in_one_converter
-description: A comprehensive, feature-rich toolbox app with calculators and converters for everyday use.
+name: utilz_hub
+description: Utilz Hub — an offline calculator & study toolkit for students, with 90+ tools.
 publish_to: 'none'
-version: 2.0.0+2
+version: 3.0.0+3
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: '>=3.5.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
   intl: ^0.20.2
   collection: ^1.17.0
-  http: ^1.2.0
   shared_preferences: ^2.3.0
   share_plus: ^10.1.4
-  path_provider: ^2.1.0
 
 dev_dependencies:
   flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_driver:
     sdk: flutter
   flutter_lints: ^6.0.0
 

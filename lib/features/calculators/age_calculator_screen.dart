@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 
 class AgeCalculatorScreen extends StatefulWidget {
   final Color categoryColor;
@@ -13,22 +14,50 @@ class _AgeCalculatorScreenState extends State<AgeCalculatorScreen> {
   DateTime _birthDate = DateTime(2000, 1, 1);
   DateTime _currentDate = DateTime.now();
 
-  Duration get _ageDuration => _currentDate.difference(_birthDate);
-  int get _years => (_ageDuration.inDays / 365).floor();
-  int get _months => ((_ageDuration.inDays % 365) / 30).floor();
-  int get _days => (_ageDuration.inDays % 365) % 30;
+  Duration get _ageDuration {
+    final from = DateTime.utc(_birthDate.year, _birthDate.month, _birthDate.day);
+    final to = DateTime.utc(_currentDate.year, _currentDate.month, _currentDate.day);
+    return to.isBefore(from) ? Duration.zero : to.difference(from);
+  }
+
+  /// Calendar-accurate years / months / days (handles month lengths & leap years).
+  ({int y, int m, int d}) get _diff {
+    final from = DateTime(_birthDate.year, _birthDate.month, _birthDate.day);
+    final to = DateTime(_currentDate.year, _currentDate.month, _currentDate.day);
+    if (to.isBefore(from)) return (y: 0, m: 0, d: 0);
+    var y = to.year - from.year;
+    var m = to.month - from.month;
+    var d = to.day - from.day;
+    if (d < 0) {
+      m -= 1;
+      d += DateTime(to.year, to.month, 0).day; // days in the previous month
+    }
+    if (m < 0) {
+      y -= 1;
+      m += 12;
+    }
+    return (y: y, m: m, d: d);
+  }
+
+  int get _years => _diff.y;
+  int get _months => _diff.m;
+  int get _days => _diff.d;
+
+  Map<String, String> get _exportData => {
+        'Date of birth': '${_birthDate.day}/${_birthDate.month}/${_birthDate.year}',
+        'As on': '${_currentDate.day}/${_currentDate.month}/${_currentDate.year}',
+        'Age': '$_years years, $_months months, $_days days',
+        'Total days': '${_ageDuration.inDays}',
+      };
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Age Calculator'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
+    return CalculatorScaffold(
+      title: 'Age Calculator',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Column(
           children: [
             Card(
               child: Padding(
@@ -93,7 +122,7 @@ class _AgeCalculatorScreenState extends State<AgeCalculatorScreen> {
             ),
           ],
         ),
-      ),
+      ],
     );
   }
 

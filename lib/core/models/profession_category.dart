@@ -82,7 +82,7 @@ const List<ProfessionCategory> professionCategories = [
   // 2 ─ High-School Students (sub-categories by subject)
   ProfessionCategory(
     id: 'high_school',
-    name: 'High-School',
+    name: 'School Students',
     icon: Icons.menu_book,
     color: Color(0xFF60A5FA),
     subCategories: [
@@ -90,6 +90,10 @@ const List<ProfessionCategory> professionCategories = [
         name: 'Mathematics',
         icon: Icons.calculate,
         toolIds: [
+          'scientific_calculator',
+          'equation_solver',
+          'statistics',
+          'number_tools',
           'percentage',
           'percentage_change',
           'ratio',
@@ -128,20 +132,102 @@ const List<ProfessionCategory> professionCategories = [
           'ohms_law',
           'efficiency_calculator',
           'load_calculator',
+          'physics_constants',
+        ],
+      ),
+      ProfessionSubCategory(
+        name: 'Chemistry',
+        icon: Icons.biotech,
+        toolIds: [
+          'periodic_table',
+          'physics_constants',
+          'weight',
+          'volume',
+          'temperature',
+          'pressure',
         ],
       ),
       ProfessionSubCategory(
         name: 'General',
         icon: Icons.auto_stories,
         toolIds: [
+          'marks_grades',
+          'study_timer',
+          'countdown',
+          'formula_builder',
           'area',
-          'volume',
           'data_storage',
           'time_unit',
           'date_difference',
-          'countdown',
           'bmi',
           'age',
+        ],
+      ),
+    ],
+  ),
+
+  // 2b ─ College Students
+  ProfessionCategory(
+    id: 'college',
+    name: 'College Students',
+    icon: Icons.school,
+    color: Color(0xFF4F46E5),
+    subCategories: [
+      ProfessionSubCategory(
+        name: 'Study & grades',
+        icon: Icons.fact_check,
+        toolIds: [
+          'attendance',
+          'gpa_cgpa',
+          'marks_grades',
+          'study_timer',
+          'countdown',
+          'formula_builder',
+        ],
+      ),
+      ProfessionSubCategory(
+        name: 'Maths',
+        icon: Icons.functions,
+        toolIds: [
+          'scientific_calculator',
+          'equation_solver',
+          'matrix',
+          'statistics',
+          'number_tools',
+          'scientific_notation',
+        ],
+      ),
+      ProfessionSubCategory(
+        name: 'Science & engineering',
+        icon: Icons.science,
+        toolIds: [
+          'periodic_table',
+          'physics_constants',
+          'ohms_law',
+          'pressure',
+          'energy',
+          'angle_converter',
+        ],
+      ),
+      ProfessionSubCategory(
+        name: 'Computer science',
+        icon: Icons.terminal,
+        toolIds: [
+          'time_complexity',
+          'number_base',
+          'base64_encoder',
+          'data_storage',
+          'color_converter',
+        ],
+      ),
+      ProfessionSubCategory(
+        name: 'Money',
+        icon: Icons.wallet,
+        toolIds: [
+          'bill_splitter',
+          'discount',
+          'emi',
+          'sip',
         ],
       ),
     ],

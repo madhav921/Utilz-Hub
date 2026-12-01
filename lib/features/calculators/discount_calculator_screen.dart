@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 import '../../core/widgets/slider_with_input.dart';
 
 class DiscountCalculatorScreen extends StatefulWidget {
@@ -21,7 +22,7 @@ class _DiscountCalculatorScreenState extends State<DiscountCalculatorScreen> {
   void _calculate() {
     if (!_formKey.currentState!.validate()) return;
 
-    final originalPrice = double.parse(_priceController.text);
+    final originalPrice = double.tryParse(_priceController.text) ?? 0;
     final discountAmount = originalPrice * (_discountPercent / 100);
     final finalPrice = originalPrice - discountAmount;
     final savings = discountAmount;
@@ -43,17 +44,25 @@ class _DiscountCalculatorScreenState extends State<DiscountCalculatorScreen> {
     super.dispose();
   }
 
+  Map<String, String>? get _exportData {
+    final r = _result;
+    if (r == null) return null;
+    return {
+      'Price': '₹${r.originalPrice.toStringAsFixed(2)}',
+      'Discount': '${r.discountPercent.toStringAsFixed(1)}%',
+      'You save': '₹${r.savings.toStringAsFixed(2)}',
+      'Final price': '₹${r.finalPrice.toStringAsFixed(2)}',
+    };
+  }
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Discount Calculator'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Form(
+    return CalculatorScaffold(
+      title: 'Discount Calculator',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Form(
           key: _formKey,
           child: Column(
             children: [
@@ -95,7 +104,7 @@ class _DiscountCalculatorScreenState extends State<DiscountCalculatorScreen> {
                         return 'Please enter a price';
                       }
                       if (double.tryParse(value) == null ||
-                          double.parse(value) <= 0) {
+                          (double.tryParse(value) ?? 0) <= 0) {
                         return 'Please enter a valid price';
                       }
                       return null;
@@ -251,7 +260,7 @@ class _DiscountCalculatorScreenState extends State<DiscountCalculatorScreen> {
             ],
           ),
         ),
-      ),
+      ],
     );
   }
 

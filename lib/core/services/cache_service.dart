@@ -1,13 +1,10 @@
 import 'dart:convert';
+import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Service for caching live rate data locally.
-///
-/// Strategy:
-/// - Currency rates: cached 6–12 hours
-/// - Gold/Silver prices: cached 2–4 hours
-/// - On app open → check cache timestamp → fetch if stale
-/// - If API fails → return cached data + staleness flag
+import 'prefs.dart';
+
+/// Local key-value storage for favourites, folders and orderings.
 class CacheService {
   static const _prefix = 'cache_';
   static const _tsPrefix = 'cache_ts_';
@@ -16,7 +13,7 @@ class CacheService {
 
   /// Initialize SharedPreferences instance.
   static Future<void> init() async {
-    _prefs ??= await SharedPreferences.getInstance();
+    _prefs = await Prefs.init();
   }
 
   /// Save data to cache with current timestamp.
@@ -70,12 +67,19 @@ class CacheService {
   // ── Favourites ──────────────────────────────────────────
 
   static const _favKey = 'favourite_tool_ids';
-  static const int maxFavourites = 10;
+  static const int maxFavourites = 24;
+
+  /// Bumped whenever favourites change.
+  static final ValueNotifier<int> favouritesRevision = ValueNotifier(0);
+
+  /// Synchronous read (after [init]).
+  static List<String> get favouritesNow => _prefs?.getStringList(_favKey) ?? const [];
 
   /// Save favourite tool IDs.
   static Future<void> saveFavourites(List<String> toolIds) async {
     await init();
-    _prefs!.setStringList(_favKey, toolIds);
+    await _prefs!.setStringList(_favKey, toolIds);
+    favouritesRevision.value++;
   }
 
   /// Load favourite tool IDs. Returns null if never set (use defaults).

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 import 'dart:math' as math;
 import '../../core/widgets/slider_with_input.dart';
 
@@ -28,26 +29,22 @@ class _EMICalculatorScreenState extends State<EMICalculatorScreen> {
   void _calculate() {
     if (!_formKey.currentState!.validate()) return;
 
-    final principal = double.parse(_principalController.text.isEmpty
-        ? _principal.toString()
-        : _principalController.text);
-    final annualRate = double.parse(_rateController.text.isEmpty
-        ? _interestRate.toString()
-        : _rateController.text);
+    final principal = double.tryParse(_principalController.text) ?? _principal;
+    final annualRate = double.tryParse(_rateController.text) ?? _interestRate;
+    final tenureInput = double.tryParse(_tenureController.text);
     final months = _tenureMode == TenureMode.years
-        ? int.parse(_tenureController.text.isEmpty
-                ? (_tenure / 12).toString()
-                : _tenureController.text) *
-            12
-        : int.parse(_tenureController.text.isEmpty
-            ? _tenure.toString()
-            : _tenureController.text);
+        ? ((tenureInput ?? _tenure / 12) * 12).round()
+        : (tenureInput ?? _tenure.toDouble()).round();
+    if (principal <= 0 || months <= 0 || annualRate < 0) {
+      setState(() => _result = null);
+      return;
+    }
 
     final monthlyRate = annualRate / 12 / 100;
-    final emi = (principal *
-            monthlyRate *
-            math.pow(1 + monthlyRate, months)) /
-        (math.pow(1 + monthlyRate, months) - 1);
+    final emi = monthlyRate == 0
+        ? principal / months
+        : (principal * monthlyRate * math.pow(1 + monthlyRate, months)) /
+            (math.pow(1 + monthlyRate, months) - 1);
 
     final totalPayment = emi * months;
     final totalInterest = totalPayment - principal;
@@ -72,17 +69,27 @@ class _EMICalculatorScreenState extends State<EMICalculatorScreen> {
     super.dispose();
   }
 
+  Map<String, String>? get _exportData {
+    final r = _result;
+    if (r == null || !r.emi.isFinite) return null;
+    return {
+      'Loan': '₹${r.principal.toStringAsFixed(0)}',
+      'Rate': '${r.interestRate.toStringAsFixed(2)}%',
+      'Tenure': '${r.months} months',
+      'EMI': '₹${r.emi.toStringAsFixed(2)}',
+      'Total interest': '₹${r.totalInterest.toStringAsFixed(2)}',
+      'Total payment': '₹${r.totalPayment.toStringAsFixed(2)}',
+    };
+  }
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('EMI Calculator'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Form(
+    return CalculatorScaffold(
+      title: 'EMI Calculator',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Form(
           key: _formKey,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -116,7 +123,7 @@ class _EMICalculatorScreenState extends State<EMICalculatorScreen> {
             ],
           ),
         ),
-      ),
+      ],
     );
   }
 

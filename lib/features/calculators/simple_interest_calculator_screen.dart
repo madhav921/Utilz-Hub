@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 import '../../core/widgets/slider_with_input.dart';
 
 class SimpleInterestCalculatorScreen extends StatefulWidget {
@@ -18,17 +19,22 @@ class _SimpleInterestCalculatorScreenState extends State<SimpleInterestCalculato
   double get _interest => (_principal * _rate * _time) / 100;
   double get _totalAmount => _principal + _interest;
 
+  Map<String, String> get _exportData => {
+        'Principal': '₹${_principal.toStringAsFixed(0)}',
+        'Rate': '${_rate.toStringAsFixed(2)}%',
+        'Time': '${_time.toStringAsFixed(1)} years',
+        'Interest': '₹${_interest.toStringAsFixed(2)}',
+        'Total': '₹${_totalAmount.toStringAsFixed(2)}',
+      };
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Simple Interest'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
+    return CalculatorScaffold(
+      title: 'Simple Interest',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Column(
           children: [
             Card(
               child: Padding(
@@ -84,7 +90,7 @@ class _SimpleInterestCalculatorScreenState extends State<SimpleInterestCalculato
             ),
           ],
         ),
-      ),
+      ],
     );
   }
 

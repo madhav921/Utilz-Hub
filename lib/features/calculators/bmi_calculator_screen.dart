@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 import '../../core/widgets/slider_with_input.dart';
 
 class BMICalculatorScreen extends StatefulWidget {
@@ -52,17 +53,22 @@ class _BMICalculatorScreenState extends State<BMICalculatorScreen> {
     return _bmr * (multipliers[_activityLevel] ?? 1.55);
   }
 
+  Map<String, String> get _exportData => {
+        'Weight': '${_weight.toStringAsFixed(1)} kg',
+        'Height': '${_height.toStringAsFixed(0)} cm',
+        'BMI': _bmi.toStringAsFixed(1),
+        'Category': _bmiCategory,
+        'Calories/day': _calories.toStringAsFixed(0),
+      };
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('BMI & Calorie Calculator'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
+    return CalculatorScaffold(
+      title: 'BMI & Calorie Calculator',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Column(
           children: [
             Card(
               child: Padding(
@@ -137,7 +143,7 @@ class _BMICalculatorScreenState extends State<BMICalculatorScreen> {
             ),
           ],
         ),
-      ),
+      ],
     );
   }
 

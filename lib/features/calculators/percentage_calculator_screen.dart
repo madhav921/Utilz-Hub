@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 
 enum PercentageMode {
   basic,
@@ -45,8 +46,14 @@ class _PercentageCalculatorScreenState
   void _calculate() {
     if (!_formKey.currentState!.validate()) return;
 
-    final value1 = double.parse(_value1Controller.text);
-    final value2 = double.parse(_value2Controller.text);
+    final value1 = double.tryParse(_value1Controller.text) ?? 0;
+    final value2 = double.tryParse(_value2Controller.text) ?? 0;
+    if (_mode == PercentageMode.change && value1 == 0) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('The original value can’t be 0 for % change')),
+      );
+      return;
+    }
 
     setState(() {
       if (_mode == PercentageMode.basic) {
@@ -59,19 +66,31 @@ class _PercentageCalculatorScreenState
     });
   }
 
+  Map<String, String>? get _exportData {
+    final r = _result;
+    if (r == null || !r.isFinite) return null;
+    return _mode == PercentageMode.basic
+        ? {
+            'Question': '${_value1Controller.text}% of ${_value2Controller.text}',
+            'Answer': r.toStringAsFixed(r % 1 == 0 ? 0 : 4).replaceAll(RegExp(r'0+$'), '').replaceAll(RegExp(r'\.$'), ''),
+          }
+        : {
+            'From': _value1Controller.text,
+            'To': _value2Controller.text,
+            'Change': '${r >= 0 ? '+' : ''}${r.toStringAsFixed(2)}%',
+          };
+  }
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(_mode == PercentageMode.basic
+    return CalculatorScaffold(
+      title: _mode == PercentageMode.basic
             ? 'Percentage Calculator'
-            : 'Percentage Change'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Form(
+            : 'Percentage Change',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Form(
           key: _formKey,
           child: Column(
             children: [
@@ -216,7 +235,7 @@ class _PercentageCalculatorScreenState
             ],
           ),
         ),
-      ),
+      ],
     );
   }
 }

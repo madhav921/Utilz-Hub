@@ -37,7 +37,7 @@ android {
 
     defaultConfig {
         applicationId = "com.madhavp.utilzhub"
-        minSdk = maxOf(flutter.minSdkVersion, 23)
+        minSdk = maxOf(flutter.minSdkVersion, 24) // Android 7.0+ (APK Signature Scheme v2)
         targetSdk = 36
         versionCode = flutter.versionCode
         versionName = flutter.versionName

@@ -72,6 +72,15 @@ jobs:
           flutter build appbundle --release 2>&1 | tee out/logs/build_aab.txt
           cp build/app/outputs/bundle/release/app-release.aab out/app-release-unsigned.aab
 
+      - name: Build release APK (unsigned, for upload-key signing)
+        id: apk_unsigned
+        continue-on-error: true
+        env:
+          UNSIGNED_RELEASE: "1"
+        run: |
+          flutter build apk --release 2>&1 | tee out/logs/build_apk_unsigned.txt || true
+          cp build/app/outputs/apk/release/app-release-unsigned.apk out/app-release-unsigned.apk
+
       - name: Build release APK (test-signed, for sideload/emulator)
         id: apk
         continue-on-error: true
@@ -79,7 +88,15 @@ jobs:
           set -o pipefail
           flutter build apk --release 2>&1 | tee out/logs/build_apk.txt
           cp build/app/outputs/flutter-apk/app-release.apk out/app-release-testsigned.apk
-          ls -la out
+          ls -la out | tee out/logs/outputs.txt
+
+      - name: Reference - current Flutter Android template
+        continue-on-error: true
+        run: |
+          flutter create --platforms android --project-name tpl /tmp/tpl > /dev/null
+          for f in settings.gradle.kts gradle.properties gradle/wrapper/gradle-wrapper.properties app/build.gradle.kts; do
+            echo "=== $f"; cat /tmp/tpl/android/$f
+          done > out/logs/flutter_template.txt
 
       - name: Upload build outputs
         if: always()
@@ -90,7 +107,7 @@ jobs:
           retention-days: 3
 
       - name: Fail if any step failed
-        if: steps.analyze.outcome == 'failure' || steps.tests.outcome == 'failure' || steps.aab.outcome == 'failure' || steps.apk.outcome == 'failure'
+        if: steps.analyze.outcome == 'failure' || steps.tests.outcome == 'failure' || steps.aab.outcome == 'failure' || steps.apk.outcome == 'failure' || steps.apk_unsigned.outcome == 'failure'
         run: |
           echo "analyze=${{ steps.analyze.outcome }} tests=${{ steps.tests.outcome }} aab=${{ steps.aab.outcome }} apk=${{ steps.apk.outcome }}"
           exit 1

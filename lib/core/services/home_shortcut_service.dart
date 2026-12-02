@@ -19,6 +19,16 @@ class HomeShortcutService {
     }
   }
 
+  /// Called when a pinned shortcut is tapped while the app is already open.
+  static void listen(void Function(String toolId) onOpenTool) {
+    _channel.setMethodCallHandler((call) async {
+      if (call.method == 'openTool' && call.arguments is String) {
+        onOpenTool(call.arguments as String);
+      }
+      return null;
+    });
+  }
+
   /// Returns `true` if the platform supports pinned shortcuts.
   static Future<bool> get isSupported async {
     try {

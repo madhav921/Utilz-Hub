@@ -1,0 +1,204 @@
+name: Build & Test
+
+# Builds the Android release artifacts, runs all tests (host + emulator) and
+# publishes the outputs (AAB, APK, logs, screenshots) to the `ci-builds`
+# branch so they can be fetched with plain git.
+
+on:
+  push:
+    branches: [main, student-edition]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+env:
+  JAVA_VERSION: "17"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Prepare output dir
+        run: mkdir -p out/logs
+
+      - name: Flutter version
+        run: flutter --version | tee out/logs/flutter_version.txt
+
+      - name: Pub get
+        run: |
+          flutter pub get 2>&1 | tee out/logs/pub_get.txt
+          cp pubspec.lock out/pubspec.lock
+
+      - name: Analyze
+        id: analyze
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          flutter analyze --no-fatal-infos 2>&1 | tee out/logs/analyze.txt
+
+      - name: Unit & widget tests
+        id: tests
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          flutter test --reporter expanded 2>&1 | tee out/logs/test.txt
+
+      - name: Build release App Bundle (unsigned, for Play upload signing)
+        id: aab
+        continue-on-error: true
+        env:
+          UNSIGNED_RELEASE: "1"
+        run: |
+          set -o pipefail
+          flutter build appbundle --release 2>&1 | tee out/logs/build_aab.txt
+          cp build/app/outputs/bundle/release/app-release.aab out/app-release-unsigned.aab
+
+      - name: Build release APK (unsigned, for upload-key signing)
+        id: apk_unsigned
+        continue-on-error: true
+        env:
+          UNSIGNED_RELEASE: "1"
+        run: |
+          flutter build apk --release 2>&1 | tee out/logs/build_apk_unsigned.txt || true
+          cp build/app/outputs/apk/release/app-release-unsigned.apk out/app-release-unsigned.apk
+          flutter build apk --release --split-per-abi 2>&1 | tee out/logs/build_apk_split_unsigned.txt || true
+          cp build/app/outputs/apk/release/app-arm64-v8a-release-unsigned.apk out/app-arm64-v8a-release-unsigned.apk
+
+      - name: Build release APK (test-signed, for sideload/emulator)
+        id: apk
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          flutter build apk --release 2>&1 | tee out/logs/build_apk.txt
+          cp build/app/outputs/flutter-apk/app-release.apk out/app-release-testsigned.apk
+          ls -la out | tee out/logs/outputs.txt
+
+      - name: Reference - current Flutter Android template
+        continue-on-error: true
+        run: |
+          flutter create --platforms android --project-name tpl /tmp/tpl > /dev/null
+          for f in settings.gradle.kts gradle.properties gradle/wrapper/gradle-wrapper.properties app/build.gradle.kts; do
+            echo "=== $f"; cat /tmp/tpl/android/$f
+          done > out/logs/flutter_template.txt
+
+      - name: Upload build outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-out
+          path: out
+          retention-days: 3
+
+      - name: Fail if any step failed
+        if: steps.analyze.outcome == 'failure' || steps.tests.outcome == 'failure' || steps.aab.outcome == 'failure' || steps.apk.outcome == 'failure' || steps.apk_unsigned.outcome == 'failure'
+        run: |
+          echo "analyze=${{ steps.analyze.outcome }} tests=${{ steps.tests.outcome }} aab=${{ steps.aab.outcome }} apk=${{ steps.apk.outcome }}"
+          exit 1
+
+  emulator:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Download build outputs
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: build-out
+          path: build-out
+
+      - run: mkdir -p emu/logs emu/screenshots && flutter pub get
+
+      - name: Run on emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_2
+          disable-animations: true
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: bash tool/ci_emulator.sh
+
+      - name: Upload emulator outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: emu-out
+          path: emu
+          retention-days: 3
+
+  publish:
+    needs: [build, emulator]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: build-out
+          path: payload/build
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: emu-out
+          path: payload/emulator
+      - name: Commit outputs to ci-builds branch
+        env:
+          GH_REPO: ${{ github.repository }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p payload
+          cat > payload/STATUS.txt <<EOF
+          commit=${{ github.sha }}
+          ref=${{ github.ref_name }}
+          run=${{ github.run_id }}
+          build=${{ needs.build.result }}
+          emulator=${{ needs.emulator.result }}
+          date=$(date -u +%FT%TZ)
+          EOF
+          cd payload
+          git init -q -b ci-builds
+          git config user.name "ci-bot"
+          git config user.email "ci-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "CI outputs for ${{ github.sha }} (run ${{ github.run_id }})"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GH_REPO}.git" ci-builds

@@ -2,11 +2,10 @@ import 'package:flutter/material.dart';
 import '../../core/models/tool_category.dart';
 import '../../core/services/cache_service.dart';
 import '../home/tool_router.dart';
-import 'custom_tool_builder_screen.dart';
 
 /// "My Space" tab — user-managed folders with favourites at the top.
 ///
-/// • **Everyday Essentials** is a built-in favourites folder (max 10 tools).
+/// • **Favourites** — starred tools (also shown on Home).
 /// • Users can create unlimited custom folders and add any tools to them.
 /// • All data persists via [CacheService].
 class MySpaceScreen extends StatefulWidget {
@@ -27,8 +26,15 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
   @override
   void initState() {
     super.initState();
+    CacheService.favouritesRevision.addListener(_loadFavourites);
     _loadFavourites();
     _loadFolders();
+  }
+
+  @override
+  void dispose() {
+    CacheService.favouritesRevision.removeListener(_loadFavourites);
+    super.dispose();
   }
 
   // ── Favourites ──────────────────────────────────────────
@@ -56,7 +62,7 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
   Future<void> _addFavourite() async {
     if (_favouriteIds.length >= CacheService.maxFavourites) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Maximum 10 favourites reached')),
+        SnackBar(content: Text('Maximum ${CacheService.maxFavourites} favourites reached')),
       );
       return;
     }
@@ -338,7 +344,7 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final favColor = const Color(0xFFEC4899);
+    const favColor = Color(0xFFF59E0B);
 
     return Scaffold(
       appBar: AppBar(
@@ -355,8 +361,8 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
         children: [
           // ── Everyday Essentials Section ──
           _SectionHeader(
-            icon: Icons.favorite,
-            title: 'Everyday Essentials',
+            icon: Icons.star,
+            title: 'Favourites',
             color: favColor,
             trailing: IconButton(
               icon: const Icon(Icons.add_circle_outline),
@@ -367,11 +373,11 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
           ),
           if (_favouritesLoaded && _favouriteTools.isEmpty)
             _EmptyState(
-              icon: Icons.favorite_border,
+              icon: Icons.star_border,
               color: favColor,
-              title: 'Your Favourites',
+              title: 'Your favourites',
               subtitle:
-                  'Tap the ♡ icon on any tool to add it here for quick access.',
+                  'Tap the ☆ star next to any tool to keep it here and on Home.',
             ),
           if (_favouritesLoaded && _favouriteTools.isNotEmpty)
             _ToolGrid(
@@ -383,13 +389,9 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
 
           const SizedBox(height: 20),
 
-          // ── Custom Tool Builder (Coming Soon) ──
-          _CustomToolBuilderBanner(
-            onTap: () => Navigator.push(
-              context,
-              MaterialPageRoute(
-                  builder: (_) => const CustomToolBuilderScreen()),
-            ),
+          // ── My Formulas ──
+          _MyFormulasBanner(
+            onTap: () => ToolRouter.openById(context, 'formula_builder'),
           ),
 
           const SizedBox(height: 20),
@@ -440,13 +442,7 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
     );
   }
 
-  void _openTool(Tool tool, Color color) {
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-          builder: (_) => ToolRouter.getScreen(tool, color)),
-    );
-  }
+  void _openTool(Tool tool, Color color) => ToolRouter.open(context, tool);
 
   void _showFavRemoveDialog(Tool tool) {
     showDialog(
@@ -454,7 +450,7 @@ class _MySpaceScreenState extends State<MySpaceScreen> {
       builder: (ctx) => AlertDialog(
         title: const Text('Remove Favourite?'),
         content: Text(
-            'Remove "${tool.name}" from Everyday Essentials?'),
+            'Remove "${tool.name}" from favourites?'),
         actions: [
           TextButton(
               onPressed: () => Navigator.pop(ctx),
@@ -542,12 +538,15 @@ class _SectionHeader extends StatelessWidget {
         children: [
           Icon(icon, color: color, size: 22),
           const SizedBox(width: 8),
-          Text(title,
-              style: TextStyle(
-                  fontSize: 17,
-                  fontWeight: FontWeight.bold,
-                  color: color)),
-          const Spacer(),
+          Expanded(
+            child: Text(title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.bold,
+                    color: color)),
+          ),
           if (trailing != null) trailing!,
         ],
       ),
@@ -801,110 +800,31 @@ class _FolderCard extends StatelessWidget {
   }
 }
 
-/// Banner card promoting the upcoming Custom Tool Builder feature.
-class _CustomToolBuilderBanner extends StatelessWidget {
+/// Banner linking to the user's own formulas.
+class _MyFormulasBanner extends StatelessWidget {
   final VoidCallback onTap;
 
-  const _CustomToolBuilderBanner({required this.onTap});
-
-  static const _accent = Color(0xFF6366F1);
+  const _MyFormulasBanner({required this.onTap});
 
   @override
   Widget build(BuildContext context) {
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-    return GestureDetector(
-      onTap: onTap,
-      child: Container(
-        width: double.infinity,
-        padding: const EdgeInsets.all(16),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(16),
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: [
-              _accent.withValues(alpha: isDark ? 0.18 : 0.12),
-              _accent.withValues(alpha: isDark ? 0.06 : 0.04),
-            ],
-          ),
-          border: Border.all(
-            color: _accent.withValues(alpha: 0.2),
-          ),
+    final cs = Theme.of(context).colorScheme;
+    return Card(
+      child: ListTile(
+        key: const Key('my_formulas_banner'),
+        onTap: onTap,
+        leading: CircleAvatar(
+          backgroundColor: cs.primaryContainer,
+          child: Icon(Icons.edit_note, color: cs.onPrimaryContainer),
         ),
-        child: Row(
-          children: [
-            Container(
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: _accent.withValues(alpha: 0.15),
-              ),
-              child: const Icon(Icons.build_circle_outlined,
-                  size: 28, color: _accent),
-            ),
-            const SizedBox(width: 14),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  const Row(
-                    children: [
-                      Text('Custom Tool Builder',
-                          style: TextStyle(
-                              fontSize: 15,
-                              fontWeight: FontWeight.bold,
-                              color: _accent)),
-                      SizedBox(width: 8),
-                      _ComingSoonChip(),
-                    ],
-                  ),
-                  const SizedBox(height: 4),
-                  Text(
-                    'Build your own calculators and converters',
-                    style: TextStyle(
-                      fontSize: 12,
-                      color: isDark
-                          ? Colors.grey.shade400
-                          : Colors.grey.shade600,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            Icon(Icons.chevron_right,
-                color: _accent.withValues(alpha: 0.6)),
-          ],
-        ),
+        title: const Text('My Formulas', style: TextStyle(fontWeight: FontWeight.w700)),
+        subtitle: const Text('Save your own formulas and solve them in one tap'),
+        trailing: const Icon(Icons.chevron_right),
       ),
     );
   }
 }
 
-class _ComingSoonChip extends StatelessWidget {
-  const _ComingSoonChip();
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(10),
-        color: const Color(0xFF6366F1).withValues(alpha: 0.15),
-      ),
-      child: const Text(
-        'COMING SOON',
-        style: TextStyle(
-          fontSize: 9,
-          fontWeight: FontWeight.bold,
-          color: Color(0xFF6366F1),
-          letterSpacing: 0.5,
-        ),
-      ),
-    );
-  }
-}
-
-/// Tool picker search delegate.
 class _ToolPickerDelegate extends SearchDelegate<Tool?> {
   final Set<String> excludeIds;
 

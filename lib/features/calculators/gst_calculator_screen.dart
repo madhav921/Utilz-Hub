@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 import '../../core/widgets/slider_with_input.dart';
 
 /// Enhanced GST Calculator with comprehensive features
@@ -45,7 +46,7 @@ class _GSTCalculatorScreenState extends State<GSTCalculatorScreen>
   void _calculate() {
     if (!_formKey.currentState!.validate()) return;
 
-    final amount = double.parse(_amountController.text);
+    final amount = double.tryParse(_amountController.text) ?? 0;
     late GSTResult result;
 
     if (_mode == GSTMode.exclusive) {
@@ -84,17 +85,26 @@ class _GSTCalculatorScreenState extends State<GSTCalculatorScreen>
     _animationController.forward();
   }
 
+  Map<String, String>? get _exportData {
+    final r = _result;
+    if (r == null) return null;
+    return {
+      'Mode': r.mode == GSTMode.exclusive ? 'Add GST' : 'Remove GST',
+      'GST rate': '${r.gstRate.toStringAsFixed(r.gstRate % 1 == 0 ? 0 : 2)}%',
+      'Base amount': '₹${r.originalAmount.toStringAsFixed(2)}',
+      'GST': '₹${r.gstAmount.toStringAsFixed(2)}',
+      'Total': '₹${r.finalAmount.toStringAsFixed(2)}',
+    };
+  }
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('GST Calculator'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Form(
+    return CalculatorScaffold(
+      title: 'GST Calculator',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Form(
           key: _formKey,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -117,7 +127,7 @@ class _GSTCalculatorScreenState extends State<GSTCalculatorScreen>
             ],
           ),
         ),
-      ),
+      ],
     );
   }
 
@@ -273,7 +283,7 @@ class _GSTCalculatorScreenState extends State<GSTCalculatorScreen>
                 if (double.tryParse(value) == null) {
                   return 'Please enter a valid number';
                 }
-                if (double.parse(value) <= 0) {
+                if ((double.tryParse(value) ?? 0) <= 0) {
                   return 'Amount must be greater than 0';
                 }
                 return null;

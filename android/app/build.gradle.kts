@@ -1,13 +1,32 @@
+import java.io.FileInputStream
+import java.util.Properties
+
 plugins {
     id("com.android.application")
-    id("kotlin-android")
-    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    // Kotlin is built into AGP 9+. The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+// ── Release signing ───────────────────────────────────────────
+// Put your upload key details in android/key.properties (never commit it):
+//   storePassword=...
+//   keyPassword=...
+//   keyAlias=upload
+//   storeFile=/absolute/path/to/upload-keystore.jks
+// Without key.properties the release build is signed with the debug key
+// (fine for local testing only). Set UNSIGNED_RELEASE=1 to produce an
+// unsigned bundle that is signed afterwards with jarsigner.
+val keystoreProperties = Properties()
+val keystorePropertiesFile = rootProject.file("key.properties")
+val hasReleaseKey = keystorePropertiesFile.exists()
+if (hasReleaseKey) {
+    keystoreProperties.load(FileInputStream(keystorePropertiesFile))
+}
+val unsignedRelease = System.getenv("UNSIGNED_RELEASE") == "1"
+
 android {
-    namespace = "com.example.flutter_application"
-    compileSdk = flutter.compileSdkVersion
+    namespace = "com.madhavp.utilzhub"
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -15,27 +34,33 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_17.toString()
-    }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.flutter_application"
-        // You can update the following values to match your application needs.
-        // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
+        applicationId = "com.madhavp.utilzhub"
+        minSdk = maxOf(flutter.minSdkVersion, 24) // Android 7.0+ (APK Signature Scheme v2)
+        targetSdk = 36
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        if (hasReleaseKey) {
+            create("release") {
+                keyAlias = keystoreProperties["keyAlias"] as String
+                keyPassword = keystoreProperties["keyPassword"] as String
+                storeFile = file(keystoreProperties["storeFile"] as String)
+                storePassword = keystoreProperties["storePassword"] as String
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
-
+            signingConfig = when {
+                unsignedRelease -> null
+                hasReleaseKey -> signingConfigs.getByName("release")
+                else -> signingConfigs.getByName("debug")
+            }
             // ── Size optimizations ──────────────────────────
             isMinifyEnabled = true       // R8 code shrinking & obfuscation
             isShrinkResources = true     // Remove unused Android resources
@@ -46,9 +71,24 @@ android {
         }
     }
 
-    // Use `flutter build apk --split-per-abi` for per-ABI APKs (~7 MB saved each)
+    dependenciesInfo {
+        // Play Console doesn't need the Google-encrypted dependency blob.
+        includeInApk = false
+        includeInBundle = false
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
 }
 
 flutter {
     source = "../.."
+}
+
+dependencies {
+    // Pinned-shortcut APIs used by MainActivity.
+    implementation("androidx.core:core:1.13.1")
 }

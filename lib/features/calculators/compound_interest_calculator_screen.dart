@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 import 'dart:math' as math;
 import '../../core/widgets/slider_with_input.dart';
 
@@ -20,17 +21,23 @@ class _CompoundInterestCalculatorScreenState extends State<CompoundInterestCalcu
   double get _amount => _principal * math.pow(1 + (_rate / 100) / _compoundFrequency, _compoundFrequency * _time);
   double get _interest => _amount - _principal;
 
+  Map<String, String> get _exportData => {
+        'Principal': '₹${_principal.toStringAsFixed(0)}',
+        'Rate': '${_rate.toStringAsFixed(2)}%',
+        'Time': '${_time.toStringAsFixed(1)} years',
+        'Compounding': const {1: 'Annually', 2: 'Half-yearly', 4: 'Quarterly', 12: 'Monthly', 365: 'Daily'}[_compoundFrequency] ?? '$_compoundFrequency×/yr',
+        'Interest': '₹${_interest.toStringAsFixed(2)}',
+        'Amount': '₹${_amount.toStringAsFixed(2)}',
+      };
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Compound Interest'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
+    return CalculatorScaffold(
+      title: 'Compound Interest',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Column(
           children: [
             Card(
               child: Padding(
@@ -86,7 +93,7 @@ class _CompoundInterestCalculatorScreenState extends State<CompoundInterestCalcu
             ),
           ],
         ),
-      ),
+      ],
     );
   }
 

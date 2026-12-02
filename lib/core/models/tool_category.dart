@@ -40,7 +40,6 @@ class Tool {
   final IconData icon;
   final String description;
   final ToolType type;
-  final bool isLive;
 
   const Tool({
     required this.id,
@@ -48,7 +47,6 @@ class Tool {
     required this.icon,
     required this.description,
     required this.type,
-    this.isLive = false,
   });
 }
 
@@ -60,14 +58,108 @@ enum ToolType { calculator, converter }
 // ============================================================
 
 final List<ToolCategory> defaultCategories = [
-  // ── 1. Everyday Essentials (only in My Space) ──────────────
+  // ── 0. Student (first on home) ─────────────────────────────
+  const ToolCategory(
+    id: 'student',
+    name: 'Student Essentials',
+    icon: Icons.school,
+    color: Color(0xFF4F46E5),
+    sortOrder: -1,
+    tools: [
+      Tool(
+        id: 'scientific_calculator',
+        name: 'Scientific Calculator',
+        icon: Icons.calculate,
+        description: 'Trig, logs, powers, nCr — with history',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'attendance',
+        name: 'Attendance Tracker',
+        icon: Icons.fact_check,
+        description: 'Track classes & see how many you can skip',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'marks_grades',
+        name: 'Marks & Grades',
+        icon: Icons.grading,
+        description: 'Percentage, grade and score needed in finals',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'gpa_cgpa',
+        name: 'GPA / CGPA',
+        icon: Icons.school,
+        description: 'GPA calculator & % ↔ GPA',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'equation_solver',
+        name: 'Equation Solver',
+        icon: Icons.functions,
+        description: 'Quadratic and 2×2 / 3×3 linear systems',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'statistics',
+        name: 'Statistics',
+        icon: Icons.bar_chart,
+        description: 'Mean, median, mode, SD, quartiles',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'matrix',
+        name: 'Matrix Calculator',
+        icon: Icons.grid_on,
+        description: 'Determinant, inverse, multiply, transpose',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'number_tools',
+        name: 'HCF, LCM & Primes',
+        icon: Icons.tag,
+        description: 'HCF/LCM, prime factors, nCr, nPr, n!',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'study_timer',
+        name: 'Study Timer',
+        icon: Icons.timer,
+        description: 'Pomodoro focus sessions with a daily log',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'periodic_table',
+        name: 'Periodic Table',
+        icon: Icons.science,
+        description: 'All 118 elements, searchable',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'physics_constants',
+        name: 'Science Constants',
+        icon: Icons.auto_awesome,
+        description: 'c, h, G, Nₐ, R, k and more (CODATA)',
+        type: ToolType.calculator,
+      ),
+      Tool(
+        id: 'formula_builder',
+        name: 'My Formulas',
+        icon: Icons.edit_note,
+        description: 'Save your own formulas and solve them',
+        type: ToolType.calculator,
+      ),
+    ],
+  ),
+
+  // ── 1. Everyday ─────────────────────────────────────────────
   const ToolCategory(
     id: 'everyday',
-    name: 'Everyday Essentials',
+    name: 'Everyday',
     icon: Icons.favorite_outline,
     color: Color(0xFFEC4899),
     sortOrder: 0,
-    showOnHome: false,
     tools: [
       Tool(
         id: 'discount',
@@ -319,13 +411,6 @@ final List<ToolCategory> defaultCategories = [
         description: 'Speed = Distance ÷ Time',
         type: ToolType.calculator,
       ),
-      Tool(
-        id: 'gpa_cgpa',
-        name: 'GPA / CGPA',
-        icon: Icons.school,
-        description: 'GPA calculator & % ↔ GPA',
-        type: ToolType.calculator,
-      ),
     ],
   ),
 
@@ -523,48 +608,6 @@ final List<ToolCategory> defaultCategories = [
     ],
   ),
 
-  // ── 8. Live Rates ─────────────────────────────────────────
-  const ToolCategory(
-    id: 'live_rates',
-    name: 'Live Rates',
-    icon: Icons.cell_tower,
-    color: Color(0xFFEF4444),
-    sortOrder: 7,
-    tools: [
-      Tool(
-        id: 'currency',
-        name: 'Currency',
-        icon: Icons.currency_exchange,
-        description: 'Live currency conversion',
-        type: ToolType.converter,
-        isLive: true,
-      ),
-      Tool(
-        id: 'gold_price',
-        name: 'Gold Price',
-        icon: Icons.diamond,
-        description: 'Live gold price by region & karat',
-        type: ToolType.calculator,
-        isLive: true,
-      ),
-      Tool(
-        id: 'silver_price',
-        name: 'Silver Price',
-        icon: Icons.circle_outlined,
-        description: 'Live silver price by grade',
-        type: ToolType.calculator,
-        isLive: true,
-      ),
-      Tool(
-        id: 'fuel_price_live',
-        name: 'Fuel Prices',
-        icon: Icons.local_gas_station,
-        description: 'Live fuel prices by country',
-        type: ToolType.calculator,
-        isLive: true,
-      ),
-    ],
-  ),
 
   // ── 9. Health & Body ──────────────────────────────────────
   const ToolCategory(
@@ -584,13 +627,6 @@ final List<ToolCategory> defaultCategories = [
         name: 'Body Surface Area',
         icon: Icons.accessibility_new,
         description: 'BSA for drug dosing',
-        type: ToolType.calculator,
-      ),
-      Tool(
-        id: 'dosage_calculator',
-        name: 'Dosage Calculator',
-        icon: Icons.medication,
-        description: 'Drug dose by body weight',
         type: ToolType.calculator,
       ),
       Tool(
@@ -617,14 +653,13 @@ final List<ToolCategory> defaultCategories = [
     ],
   ),
 
-  // ── 10. Engineering (professions only) ────────────────────
+  // ── 10. Engineering ────────────────────
   const ToolCategory(
     id: 'engineering',
     name: 'Engineering',
     icon: Icons.engineering,
     color: Color(0xFF0891B2),
     sortOrder: 9,
-    showOnHome: false,
     tools: [
       Tool(
         id: 'pipe_flow',
@@ -692,14 +727,13 @@ final List<ToolCategory> defaultCategories = [
     ],
   ),
 
-  // ── 11. Digital Tools (professions only) ──────────────────
+  // ── 11. Digital Tools ──────────────────
   const ToolCategory(
     id: 'digital',
     name: 'Digital Tools',
     icon: Icons.code,
     color: Color(0xFF7C3AED),
     sortOrder: 10,
-    showOnHome: false,
     tools: [
       Tool(
         id: 'color_converter',
@@ -723,6 +757,13 @@ final List<ToolCategory> defaultCategories = [
         type: ToolType.calculator,
       ),
       Tool(
+        id: 'time_complexity',
+        name: 'Big-O Cheat Sheet',
+        icon: Icons.speed,
+        description: 'Time complexity of common algorithms',
+        type: ToolType.calculator,
+      ),
+      Tool(
         id: 'base64_encoder',
         name: 'Base64 Encoder',
         icon: Icons.code,
@@ -732,14 +773,13 @@ final List<ToolCategory> defaultCategories = [
     ],
   ),
 
-  // ── 12. Real Estate & Vehicle (professions only) ──────────
+  // ── 12. Real Estate & Vehicle ──────────
   const ToolCategory(
     id: 'real_estate',
     name: 'Real Estate & Vehicle',
     icon: Icons.real_estate_agent,
     color: Color(0xFFFB923C),
     sortOrder: 11,
-    showOnHome: false,
     tools: [
       Tool(
         id: 'vehicle_cost',
@@ -779,72 +819,6 @@ final List<ToolCategory> defaultCategories = [
     ],
   ),
 
-  // ── 13. Document Tools (Coming Soon) ──────────────────────
-  const ToolCategory(
-    id: 'document_tools',
-    name: 'Document Tools',
-    icon: Icons.description,
-    color: Color(0xFF64748B),
-    sortOrder: 12,
-    tools: [
-      Tool(
-        id: 'pdf_merge',
-        name: 'Merge PDFs',
-        icon: Icons.merge_type,
-        description: 'Combine multiple PDF files',
-        type: ToolType.calculator,
-      ),
-      Tool(
-        id: 'pdf_split',
-        name: 'Split PDF',
-        icon: Icons.call_split,
-        description: 'Extract pages from a PDF',
-        type: ToolType.calculator,
-      ),
-      Tool(
-        id: 'pdf_compress',
-        name: 'Compress PDF',
-        icon: Icons.compress,
-        description: 'Reduce PDF file size',
-        type: ToolType.calculator,
-      ),
-      Tool(
-        id: 'pdf_to_image',
-        name: 'PDF → Image',
-        icon: Icons.image,
-        description: 'Convert PDF pages to images',
-        type: ToolType.converter,
-      ),
-      Tool(
-        id: 'image_to_pdf',
-        name: 'Image → PDF',
-        icon: Icons.picture_as_pdf,
-        description: 'Convert images to a PDF',
-        type: ToolType.converter,
-      ),
-      Tool(
-        id: 'word_to_pdf',
-        name: 'Word → PDF',
-        icon: Icons.picture_as_pdf,
-        description: 'Convert DOCX to PDF',
-        type: ToolType.converter,
-      ),
-      Tool(
-        id: 'pdf_to_word',
-        name: 'PDF → Word',
-        icon: Icons.article,
-        description: 'Convert PDF to editable DOCX',
-        type: ToolType.converter,
-      ),
-      Tool(
-        id: 'pdf_watermark',
-        name: 'Watermark PDF',
-        icon: Icons.branding_watermark,
-        description: 'Add text or image watermark',
-        type: ToolType.calculator,
-      ),
-    ],
-  ),
   // ── 14. Education Basics (Pre-School only) ─────────────────
   const ToolCategory(
     id: 'education_basics',

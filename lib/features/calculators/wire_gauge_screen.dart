@@ -48,7 +48,6 @@ class _WireGaugeScreenState extends State<WireGaugeScreen> {
       title: 'Wire Gauge (AWG)',
       accentColor: c, toolId: 'wire_gauge', categoryName: 'Engineering',
       infoText: 'American Wire Gauge reference with current ratings',
-      exportData: const {'Type': 'Reference chart'},
       children: [
         TextField(
           decoration: InputDecoration(labelText: 'Search gauge', prefixIcon: const Icon(Icons.search),

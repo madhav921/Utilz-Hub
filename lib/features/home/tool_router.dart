@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../core/models/tool_category.dart';
-import 'coming_soon_screen.dart';
+import '../../core/services/history_service.dart';
+import '../../core/widgets/tool_context.dart';
 
 // ── Existing calculator screens ──────────────────────────
 import '../calculators/gst_calculator_screen.dart';
@@ -34,12 +35,6 @@ import '../calculators/date_difference_screen.dart';
 import '../calculators/work_hours_screen.dart';
 import '../calculators/countdown_screen.dart';
 
-// ── Live rate screens ────────────────────────────────────
-import '../live/currency_converter_screen.dart';
-import '../live/gold_price_screen.dart';
-import '../live/silver_price_screen.dart';
-import '../live/fuel_price_screen.dart';
-
 // ── Unit converter ───────────────────────────────────────
 import '../converters/converter_screen.dart';
 
@@ -69,7 +64,6 @@ import '../calculators/rent_calculator_screen.dart';
 
 // ── New tool screens (Health) ────────────────────────────
 import '../calculators/bsa_calculator_screen.dart';
-import '../calculators/dosage_calculator_screen.dart';
 import '../calculators/heart_rate_zones_screen.dart';
 import '../calculators/fluid_intake_screen.dart';
 
@@ -100,13 +94,82 @@ import '../calculators/ideal_body_weight_screen.dart';
 import '../calculators/base64_encoder_screen.dart';
 import '../calculators/unit_cost_area_screen.dart';
 import '../calculators/loan_eligibility_screen.dart';
+import '../calculators/time_complexity_screen.dart';
+
+// ── Student tools ────────────────────────────────────────
+import '../student/attendance_screen.dart';
+import '../student/constants_screen.dart';
+import '../student/equation_solver_screen.dart';
+import '../student/formula_builder_screen.dart';
+import '../student/marks_grades_screen.dart';
+import '../student/matrix_screen.dart';
+import '../student/number_tools_screen.dart';
+import '../student/periodic_table_screen.dart';
+import '../student/scientific_calculator_screen.dart';
+import '../student/statistics_screen.dart';
+import '../student/study_timer_screen.dart';
 
 /// Central router that maps [Tool.id] to its screen widget.
 ///
 /// Keeps all navigation in one place for easy debugging.
 class ToolRouter {
+  /// Opens [tool], remembering it in "Recent".
+  static Future<void> open(BuildContext context, Tool tool) {
+    RecentToolsService.add(tool.id);
+    final cat = categoryForTool(tool.id);
+    return Navigator.of(context).push(
+      MaterialPageRoute(
+        settings: RouteSettings(name: '/tool/${tool.id}'),
+        builder: (_) => getScreen(tool, cat?.color ?? const Color(0xFF4F46E5)),
+      ),
+    );
+  }
+
+  /// Opens a tool by id (used by shortcuts, history and recents).
+  static Future<void> openById(BuildContext context, String toolId) async {
+    final tool = allToolsById[toolId];
+    if (tool != null) await open(context, tool);
+  }
+
+  /// The screen for [tool], wrapped in a [ToolContext].
   static Widget getScreen(Tool tool, Color color) {
+    final cat = categoryForTool(tool.id);
+    return ToolContext(
+      toolId: tool.id,
+      toolName: tool.name,
+      categoryName: cat?.name ?? '',
+      child: _screen(tool, color),
+    );
+  }
+
+  static Widget _screen(Tool tool, Color color) {
     switch (tool.id) {
+      // ── Student ─────────────────────────────────────────
+      case 'scientific_calculator':
+        return const ScientificCalculatorScreen();
+      case 'attendance':
+        return AttendanceScreen(categoryColor: color);
+      case 'marks_grades':
+        return MarksGradesScreen(categoryColor: color);
+      case 'equation_solver':
+        return EquationSolverScreen(categoryColor: color);
+      case 'statistics':
+        return StatisticsScreen(categoryColor: color);
+      case 'matrix':
+        return MatrixScreen(categoryColor: color);
+      case 'number_tools':
+        return NumberToolsScreen(categoryColor: color);
+      case 'study_timer':
+        return StudyTimerScreen(categoryColor: color);
+      case 'periodic_table':
+        return PeriodicTableScreen(categoryColor: color);
+      case 'physics_constants':
+        return ConstantsScreen(categoryColor: color);
+      case 'formula_builder':
+        return FormulaBuilderScreen(categoryColor: color);
+      case 'time_complexity':
+        return TimeComplexityScreen(categoryColor: color);
+
       // ── Everyday Essentials ─────────────────────────────
       case 'discount':
         return DiscountCalculatorScreen(categoryColor: color);
@@ -206,16 +269,6 @@ class ToolRouter {
       case 'countdown':
         return CountdownScreen(categoryColor: color);
 
-      // ── Live Rates ──────────────────────────────────────
-      case 'currency':
-        return CurrencyConverterScreen(categoryColor: color);
-      case 'gold_price':
-        return GoldPriceScreen(categoryColor: color);
-      case 'silver_price':
-        return SilverPriceScreen(categoryColor: color);
-      case 'fuel_price_live':
-        return FuelPriceScreen(categoryColor: color);
-
       // ── Math / Education (new) ──────────────────────────
       case 'fraction_decimal':
         return FractionDecimalScreen(categoryColor: color);
@@ -265,8 +318,6 @@ class ToolRouter {
       // ── Health (new) ────────────────────────────────────
       case 'bsa_calculator':
         return BsaCalculatorScreen(categoryColor: color);
-      case 'dosage_calculator':
-        return DosageCalculatorScreen(categoryColor: color);
       case 'heart_rate_zones':
         return HeartRateZonesScreen(categoryColor: color);
       case 'fluid_intake':
@@ -307,21 +358,6 @@ class ToolRouter {
         return FileSizeEstimatorScreen(categoryColor: color);
       case 'base64_encoder':
         return Base64EncoderScreen(categoryColor: color);
-
-      // ── Document Tools (Coming Soon) ────────────────────
-      case 'pdf_merge':
-      case 'pdf_split':
-      case 'pdf_compress':
-      case 'pdf_to_image':
-      case 'image_to_pdf':
-      case 'word_to_pdf':
-      case 'pdf_to_word':
-      case 'pdf_watermark':
-        return ComingSoonScreen(
-          toolName: tool.name,
-          toolIcon: tool.icon,
-          accentColor: color,
-        );
 
       default:
         return _UnknownToolScreen(tool: tool, color: color);

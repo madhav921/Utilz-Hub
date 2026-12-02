@@ -1,6 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
+import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import 'prefs.dart';
 
 /// Model for a saved calculation/conversion result.
 ///
@@ -54,12 +57,10 @@ class SavedResult {
 /// - Typical 50 results ≈ 2–4 KB compressed vs 15–25 KB raw.
 class SavedResultsService {
   static const _storageKey = 'saved_results_gz';
-  static SharedPreferences? _prefs;
 
-  static Future<SharedPreferences> get _sp async {
-    _prefs ??= await SharedPreferences.getInstance();
-    return _prefs!;
-  }
+  /// Bumped on every change so open screens can refresh.
+  static final ValueNotifier<int> revision = ValueNotifier(0);
+  static Future<SharedPreferences> get _sp => Prefs.init();
 
   // ── Compression helpers ─────────────────────────────────
 
@@ -135,6 +136,7 @@ class SavedResultsService {
   static Future<void> clearAll() async {
     final sp = await _sp;
     await sp.remove(_storageKey);
+    revision.value++;
   }
 
   /// Get count of saved results (without full decompression).
@@ -149,5 +151,6 @@ class SavedResultsService {
     final json = jsonEncode(results.map((r) => r.toJson()).toList());
     final compressed = _compress(json);
     await sp.setString(_storageKey, compressed);
+    revision.value++;
   }
 }

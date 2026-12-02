@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/calculator_scaffold.dart';
 import '../../core/widgets/slider_with_input.dart';
 
 class TipCalculatorScreen extends StatefulWidget {
@@ -17,9 +18,11 @@ class _TipCalculatorScreenState extends State<TipCalculatorScreen> {
   TipResult? _result;
 
   void _calculate() {
-    if (_billController.text.isEmpty) return;
-    
-    final billAmount = double.parse(_billController.text);
+    final billAmount = double.tryParse(_billController.text);
+    if (billAmount == null || billAmount < 0) {
+      setState(() => _result = null);
+      return;
+    }
     final tipAmount = billAmount * (_tipPercent / 100);
     final totalAmount = billAmount + tipAmount;
     final perPerson = totalAmount / _splitCount;
@@ -42,17 +45,25 @@ class _TipCalculatorScreenState extends State<TipCalculatorScreen> {
     super.dispose();
   }
 
+  Map<String, String>? get _exportData {
+    final r = _result;
+    if (r == null) return null;
+    return {
+      'Bill': '₹${r.billAmount.toStringAsFixed(2)}',
+      'Tip': '${r.tipPercent.toStringAsFixed(0)}% = ₹${r.tipAmount.toStringAsFixed(2)}',
+      'Total': '₹${r.totalAmount.toStringAsFixed(2)}',
+      if (r.splitCount > 1) 'Per person (${r.splitCount})': '₹${r.perPerson.toStringAsFixed(2)}',
+    };
+  }
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Tip Calculator'),
-        backgroundColor: widget.categoryColor.withValues(alpha: 0.1),
-        foregroundColor: widget.categoryColor,
-      ),
-      body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16),
-        child: Column(
+    return CalculatorScaffold(
+      title: 'Tip Calculator',
+      accentColor: widget.categoryColor,
+      exportData: _exportData,
+      children: [
+        Column(
           children: [
             Card(
               child: Padding(
@@ -203,7 +214,7 @@ class _TipCalculatorScreenState extends State<TipCalculatorScreen> {
             ],
           ],
         ),
-      ),
+      ],
     );
   }
 

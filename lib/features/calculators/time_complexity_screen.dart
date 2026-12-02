@@ -27,16 +27,16 @@ class _TimeComplexityScreenState extends State<TimeComplexityScreen> {
     ['BST insert/delete', 'O(1)', 'O(log n)', 'O(n)'],
     ['Heap insert', 'O(1)', 'O(log n)', 'O(log n)'],
     ['Heap extract-min', 'O(1)', 'O(log n)', 'O(log n)'],
-    ['Bubble sort', '-', 'O(n²)', 'O(n²)'],
-    ['Selection sort', '-', 'O(n²)', 'O(n²)'],
-    ['Insertion sort', '-', 'O(n²)', 'O(n²)'],
-    ['Merge sort', '-', 'O(n log n)', 'O(n log n)'],
-    ['Quick sort', '-', 'O(n log n)', 'O(n²)'],
-    ['Heap sort', '-', 'O(n log n)', 'O(n log n)'],
-    ['Counting sort', '-', 'O(n+k)', 'O(n+k)'],
-    ['Radix sort', '-', 'O(nk)', 'O(nk)'],
-    ['BFS / DFS', '-', 'O(V+E)', 'O(V+E)'],
-    ['Dijkstra', '-', 'O(E log V)', 'O(E log V)'],
+    ['Bubble sort', 'O(n)', 'O(n²)', 'O(n²)'],
+    ['Selection sort', 'O(n²)', 'O(n²)', 'O(n²)'],
+    ['Insertion sort', 'O(n)', 'O(n²)', 'O(n²)'],
+    ['Merge sort', 'O(n log n)', 'O(n log n)', 'O(n log n)'],
+    ['Quick sort', 'O(n log n)', 'O(n log n)', 'O(n²)'],
+    ['Heap sort', 'O(n log n)', 'O(n log n)', 'O(n log n)'],
+    ['Counting sort', 'O(n+k)', 'O(n+k)', 'O(n+k)'],
+    ['Radix sort', 'O(nk)', 'O(nk)', 'O(nk)'],
+    ['BFS / DFS', 'O(V+E)', 'O(V+E)', 'O(V+E)'],
+    ['Dijkstra (binary heap)', 'O((V+E) log V)', 'O((V+E) log V)', 'O((V+E) log V)'],
   ];
 
   List<List<String>> get _filtered => _search.isEmpty
@@ -50,7 +50,6 @@ class _TimeComplexityScreenState extends State<TimeComplexityScreen> {
       title: 'Time Complexity',
       accentColor: c, toolId: 'time_complexity', categoryName: 'Digital Tools',
       infoText: 'Big-O reference for common algorithms',
-      exportData: const {'Type': 'Reference chart'},
       children: [
         TextField(
           decoration: InputDecoration(labelText: 'Search algorithm', prefixIcon: const Icon(Icons.search),

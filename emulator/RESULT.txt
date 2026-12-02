@@ -1,0 +1,18 @@
+release_install: Success
+release_launch: OK (pid 3549)
+monkey_1500_events: OK
+release_logcat_crashes: 0
+release_flutter_error_lines: 0
+integration_test: PASSED
+01_home.png
+02_calculator.png
+03_attendance.png
+04_marks.png
+05_equations.png
+06_periodic_table.png
+07_statistics.png
+08_history.png
+09_home_dark.png
+10_calculator_dark.png
+release_after_monkey.png
+release_launch.png

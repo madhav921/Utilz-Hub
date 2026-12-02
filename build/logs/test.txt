@@ -1,0 +1,140 @@
+Resolving dependencies...
+Downloading packages...
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.15 available)
+Got dependencies!
+2 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading /home/runner/work/Utilz-Hub/Utilz-Hub/test/logic_test.dart
+00:00 +0: /home/runner/work/Utilz-Hub/Utilz-Hub/test/logic_test.dart: Expression evaluator basic arithmetic and precedence
+00:00 +1: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +2: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +3: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +4: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +5: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +6: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +7: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +8: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +9: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +10: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +11: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +12: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +13: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +14: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +15: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +16: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +17: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +18: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +19: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +20: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +21: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +22: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +23: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell boots offline into Home with student tools
+00:00 +24: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell bottom navigation reaches every tab
+00:01 +25: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: App shell every home category opens
+00:02 +26: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool scientific_calculator builds, accepts input and records history
+00:02 +27: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool attendance builds, accepts input and records history
+00:02 +28: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool marks_grades builds, accepts input and records history
+00:03 +29: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool gpa_cgpa builds, accepts input and records history
+00:05 +30: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool equation_solver builds, accepts input and records history
+00:05 +31: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool statistics builds, accepts input and records history
+00:05 +32: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool matrix builds, accepts input and records history
+00:06 +33: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool number_tools builds, accepts input and records history
+00:06 +34: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool study_timer builds, accepts input and records history
+00:06 +35: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool periodic_table builds, accepts input and records history
+00:06 +36: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool physics_constants builds, accepts input and records history
+00:06 +37: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool formula_builder builds, accepts input and records history
+00:06 +38: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool discount builds, accepts input and records history
+00:07 +39: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool tip builds, accepts input and records history
+00:07 +40: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool bill_splitter builds, accepts input and records history
+00:07 +41: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool fuel_cost builds, accepts input and records history
+00:07 +42: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool emi builds, accepts input and records history
+00:07 +43: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool simple_interest builds, accepts input and records history
+00:08 +44: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool compound_interest builds, accepts input and records history
+00:08 +45: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool sip builds, accepts input and records history
+00:08 +46: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool fd_rd builds, accepts input and records history
+00:08 +47: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool loan_compare builds, accepts input and records history
+00:08 +48: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool depreciation builds, accepts input and records history
+00:08 +49: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool loan_prepayment builds, accepts input and records history
+00:09 +50: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool inflation_calculator builds, accepts input and records history
+00:09 +51: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool currency_denomination builds, accepts input and records history
+00:09 +52: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool gst builds, accepts input and records history
+00:09 +53: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool profit_loss builds, accepts input and records history
+00:09 +54: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool markup_margin builds, accepts input and records history
+00:09 +55: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool break_even builds, accepts input and records history
+00:10 +56: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool unit_price builds, accepts input and records history
+00:10 +57: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool salary_breakup builds, accepts input and records history
+00:10 +58: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool tax_estimator builds, accepts input and records history
+00:10 +59: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool stamp_duty builds, accepts input and records history
+00:10 +60: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool penalty_calculator builds, accepts input and records history
+00:10 +61: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool roi_calculator builds, accepts input and records history
+00:10 +62: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool percentage builds, accepts input and records history
+00:11 +63: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool percentage_change builds, accepts input and records history
+00:11 +64: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool ratio builds, accepts input and records history
+00:11 +65: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool number_base builds, accepts input and records history
+00:11 +66: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool scientific_notation builds, accepts input and records history
+00:11 +67: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool fraction_decimal builds, accepts input and records history
+00:11 +68: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool speed_distance_time builds, accepts input and records history
+00:11 +69: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool length builds, accepts input and records history
+00:12 +70: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool weight builds, accepts input and records history
+00:12 +71: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool temperature builds, accepts input and records history
+00:12 +72: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool area builds, accepts input and records history
+00:12 +73: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool volume builds, accepts input and records history
+00:12 +74: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool speed builds, accepts input and records history
+00:12 +75: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool time_unit builds, accepts input and records history
+00:12 +76: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool pressure builds, accepts input and records history
+00:12 +77: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool energy builds, accepts input and records history
+00:13 +78: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool power builds, accepts input and records history
+00:13 +79: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool data_storage builds, accepts input and records history
+00:13 +80: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool angle_converter builds, accepts input and records history
+00:13 +81: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool fuel_efficiency builds, accepts input and records history
+00:13 +82: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool circle builds, accepts input and records history
+00:13 +83: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool triangle builds, accepts input and records history
+00:13 +84: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool rectangle builds, accepts input and records history
+00:13 +85: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool volume_3d builds, accepts input and records history
+00:13 +86: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool slope_calculator builds, accepts input and records history
+00:13 +87: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool date_difference builds, accepts input and records history
+00:13 +88: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool age builds, accepts input and records history
+00:14 +89: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool work_hours builds, accepts input and records history
+00:14 +90: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool countdown builds, accepts input and records history
+00:14 +91: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool timestamp_converter builds, accepts input and records history
+00:14 +92: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool bmi builds, accepts input and records history
+00:14 +93: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool bsa_calculator builds, accepts input and records history
+00:14 +94: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool heart_rate_zones builds, accepts input and records history
+00:14 +95: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool fluid_intake builds, accepts input and records history
+00:14 +96: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool ideal_body_weight builds, accepts input and records history
+00:14 +97: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool pipe_flow builds, accepts input and records history
+00:14 +98: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool tank_capacity builds, accepts input and records history
+00:15 +99: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool wood_volume builds, accepts input and records history
+00:15 +100: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool material_estimator builds, accepts input and records history
+00:15 +101: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool wastage_calculator builds, accepts input and records history
+00:15 +102: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool load_calculator builds, accepts input and records history
+00:15 +103: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool efficiency_calculator builds, accepts input and records history
+00:15 +104: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool ohms_law builds, accepts input and records history
+00:16 +105: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool wire_gauge builds, accepts input and records history
+00:16 +106: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool color_converter builds, accepts input and records history
+00:16 +107: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool screen_dpi builds, accepts input and records history
+00:16 +108: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool file_size_estimator builds, accepts input and records history
+00:16 +109: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool time_complexity builds, accepts input and records history
+00:16 +110: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool base64_encoder builds, accepts input and records history
+00:16 +111: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool vehicle_cost builds, accepts input and records history
+00:17 +112: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool flat_buying builds, accepts input and records history
+00:17 +113: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool rent_calculator builds, accepts input and records history
+00:17 +114: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool unit_cost_area builds, accepts input and records history
+00:17 +115: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool loan_eligibility builds, accepts input and records history
+00:18 +116: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool number_compare builds, accepts input and records history
+00:18 +117: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool counting_helper builds, accepts input and records history
+00:18 +118: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Every tool addition_subtraction builds, accepts input and records history
+00:18 +119: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Scientific calculator evaluates, keeps Ans and records history
+00:18 +120: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Attendance add subject, mark present/absent, persists
+00:18 +121: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Attendance rejects attended > held
+00:18 +122: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: History, favourites, search, settings results are recorded automatically and shown in History
+00:19 +123: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: History, favourites, search, settings untouched defaults are not recorded
+00:19 +124: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: History, favourites, search, settings search finds tools by name and category
+00:19 +125: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: History, favourites, search, settings favourite from a category appears on Home
+00:19 +126: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: History, favourites, search, settings theme choice persists
+00:19 +127: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Registry & release hygiene every tool belongs to exactly one category and ids are unique
+00:19 +128: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Registry & release hygiene role groupings only reference real tools
+00:19 +129: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Registry & release hygiene AppInfo.version matches pubspec
+00:19 +130: /home/runner/work/Utilz-Hub/Utilz-Hub/test/widget_test.dart: Registry & release hygiene release manifest has no INTERNET permission
+00:19 +131: All tests passed!

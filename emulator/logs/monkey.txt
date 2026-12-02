@@ -1,0 +1,406 @@
+  bash arg: -p
+  bash arg: com.madhavp.utilzhub
+  bash arg: -s
+  bash arg: 42
+  bash arg: --throttle
+  bash arg: 120
+  bash arg: --pct-syskeys
+  bash arg: 0
+  bash arg: --pct-anyevent
+  bash arg: 0
+  bash arg: --ignore-security-exceptions
+  bash arg: -v
+  bash arg: 1500
+args: [-p, com.madhavp.utilzhub, -s, 42, --throttle, 120, --pct-syskeys, 0, --pct-anyevent, 0, --ignore-security-exceptions, -v, 1500]
+ arg: "-p"
+ arg: "com.madhavp.utilzhub"
+ arg: "-s"
+ arg: "42"
+ arg: "--throttle"
+ arg: "120"
+ arg: "--pct-syskeys"
+ arg: "0"
+ arg: "--pct-anyevent"
+ arg: "0"
+ arg: "--ignore-security-exceptions"
+ arg: "-v"
+ arg: "1500"
+data="com.madhavp.utilzhub"
+data="42"
+arg="--throttle" mCurArgData="null" mNextArg=5 argwas="--throttle" nextarg="120"
+data="120"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=7 argwas="--pct-syskeys" nextarg="0"
+data="0"
+arg="--pct-anyevent" mCurArgData="null" mNextArg=9 argwas="--pct-anyevent" nextarg="0"
+data="0"
+arg="--ignore-security-exceptions" mCurArgData="null" mNextArg=11 argwas="--ignore-security-exceptions" nextarg="-v"
+:Monkey: seed=42 count=1500
+:AllowPackage: com.madhavp.utilzhub
+:IncludeCategory: android.intent.category.LAUNCHER
+:IncludeCategory: android.intent.category.MONKEY
+// Event percentages:
+//   0: 17.64706%
+//   1: 11.764707%
+//   2: 2.3529413%
+//   3: 17.64706%
+//   4: -0.0%
+//   5: -0.0%
+//   6: 29.411766%
+//   7: 17.64706%
+//   8: -0.0%
+//   9: 2.3529413%
+//   10: 1.1764706%
+//   11: -0.0%
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Touch (ACTION_DOWN): 0:(1008.0,518.0)
+:Sending Touch (ACTION_UP): 0:(1005.3496,533.6426)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(493.0,901.0)
+:Sending Touch (ACTION_UP): 0:(485.73242,908.1748)
+:Sending Touch (ACTION_DOWN): 0:(815.0,1512.0)
+:Sending Touch (ACTION_UP): 0:(815.3965,1516.7266)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,3.0)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(303.0,1815.0)
+:Sending Touch (ACTION_UP): 0:(298.04688,1813.0615)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(323.0,1217.0)
+:Sending Touch (ACTION_UP): 0:(322.28027,1216.4707)
+:Sending Touch (ACTION_DOWN): 0:(1030.0,692.0)
+:Sending Touch (ACTION_UP): 0:(1069.5049,666.2324)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-5.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(54.0,149.0)
+:Sending Touch (ACTION_UP): 0:(56.094727,166.6123)
+:Sending Touch (ACTION_DOWN): 0:(1018.0,264.0)
+:Sending Touch (ACTION_UP): 0:(1011.3076,251.03223)
+:Sending Touch (ACTION_DOWN): 0:(129.0,857.0)
+    //[calendar_time:2026-12-02 16:44:56.827  system_uptime:56508]
+    // Sending event #100
+:Sending Touch (ACTION_UP): 0:(236.50195,979.6992)
+:Sending Touch (ACTION_DOWN): 0:(616.0,1447.0)
+:Sending Touch (ACTION_UP): 0:(618.41895,1452.6865)
+:Sending Touch (ACTION_DOWN): 0:(510.0,518.0)
+:Sending Touch (ACTION_UP): 0:(536.5508,500.08594)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-5.0)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Touch (ACTION_DOWN): 0:(738.0,784.0)
+:Sending Touch (ACTION_UP): 0:(734.5879,784.32715)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Trackball (ACTION_MOVE): 0:(0.0,3.0)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,2.0)
+:Sending Touch (ACTION_DOWN): 0:(660.0,721.0)
+:Sending Touch (ACTION_UP): 0:(674.12695,759.2334)
+:Sending Touch (ACTION_DOWN): 0:(432.0,1210.0)
+:Sending Touch (ACTION_UP): 0:(441.4082,1213.8232)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,1.0)
+    //[calendar_time:2026-12-02 16:45:00.137  system_uptime:59802]
+    // Sending event #200
+:Sending Touch (ACTION_DOWN): 0:(613.0,506.0)
+:Sending Touch (ACTION_UP): 0:(641.999,502.3291)
+:Sending Touch (ACTION_DOWN): 0:(751.0,1423.0)
+:Sending Touch (ACTION_UP): 0:(703.23535,1408.3154)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(810.0,1539.0)
+:Sending Touch (ACTION_UP): 0:(816.7871,1537.2617)
+:Sending Touch (ACTION_DOWN): 0:(721.0,1699.0)
+:Sending Touch (ACTION_UP): 0:(710.8711,1689.3916)
+:Sending Touch (ACTION_DOWN): 0:(691.0,674.0)
+:Sending Touch (ACTION_UP): 0:(698.6094,674.0615)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-1.0)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-5.0)
+:Sending Touch (ACTION_DOWN): 0:(607.0,1132.0)
+:Sending Touch (ACTION_UP): 0:(610.7549,1136.208)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(636.0,208.0)
+:Sending Touch (ACTION_UP): 0:(629.03516,197.35156)
+:Sending Touch (ACTION_DOWN): 0:(813.0,1091.0)
+:Sending Touch (ACTION_UP): 0:(790.81836,1086.1025)
+:Sending Touch (ACTION_DOWN): 0:(565.0,1538.0)
+:Sending Touch (ACTION_UP): 0:(627.6953,1468.3594)
+:Sending Touch (ACTION_DOWN): 0:(521.0,1724.0)
+    //[calendar_time:2026-12-02 16:45:03.917  system_uptime:63583]
+    // Sending event #300
+:Sending Touch (ACTION_UP): 0:(392.8877,1779.6279)
+:Sending Touch (ACTION_DOWN): 0:(669.0,694.0)
+:Sending Touch (ACTION_UP): 0:(671.2051,702.5283)
+:Sending Touch (ACTION_DOWN): 0:(325.0,1557.0)
+:Sending Touch (ACTION_UP): 0:(323.2207,1568.5039)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,3.0)
+:Sending Touch (ACTION_DOWN): 0:(701.0,1793.0)
+:Sending Touch (ACTION_UP): 0:(702.541,1796.8799)
+:Sending Touch (ACTION_DOWN): 0:(258.0,345.0)
+:Sending Touch (ACTION_UP): 0:(258.85938,344.40723)
+:Sending Touch (ACTION_DOWN): 0:(631.0,1422.0)
+:Sending Touch (ACTION_UP): 0:(606.0752,1455.4199)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(659.0,518.0)
+:Sending Touch (ACTION_UP): 0:(658.27344,513.94824)
+:Sending Touch (ACTION_DOWN): 0:(1020.0,1423.0)
+:Sending Touch (ACTION_UP): 0:(1048.6006,1473.0625)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-4.0)
+:Sending Touch (ACTION_DOWN): 0:(161.0,1774.0)
+:Sending Touch (ACTION_UP): 0:(176.41309,1788.7402)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,3.0)
+:Sending Touch (ACTION_DOWN): 0:(771.0,1626.0)
+:Sending Touch (ACTION_UP): 0:(725.72266,1599.1816)
+:Sending Touch (ACTION_DOWN): 0:(540.0,1573.0)
+:Sending Touch (ACTION_UP): 0:(580.53516,1598.9697)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,-1.0)
+    //[calendar_time:2026-12-02 16:45:06.292  system_uptime:65957]
+    // Sending event #400
+:Sending Touch (ACTION_DOWN): 0:(762.0,1837.0)
+:Sending Touch (ACTION_UP): 0:(757.81055,1832.2422)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-5.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(428.0,450.0)
+:Sending Touch (ACTION_UP): 0:(514.2656,422.40527)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(613.0,542.0)
+:Sending Touch (ACTION_UP): 0:(614.0908,539.501)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(66.0,984.0)
+:Sending Touch (ACTION_UP): 0:(75.69141,987.709)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,2.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,-1.0)
+    //[calendar_time:2026-12-02 16:45:09.223  system_uptime:68889]
+    // Sending event #500
+:Sending Touch (ACTION_DOWN): 0:(426.0,942.0)
+:Sending Touch (ACTION_UP): 0:(422.33496,911.9365)
+:Sending Touch (ACTION_DOWN): 0:(609.0,1295.0)
+:Sending Touch (ACTION_UP): 0:(632.17676,1335.7363)
+:Sending Touch (ACTION_DOWN): 0:(710.0,1469.0)
+:Sending Touch (ACTION_UP): 0:(709.6797,1469.3604)
+:Sending Touch (ACTION_DOWN): 0:(44.0,1162.0)
+:Sending Touch (ACTION_UP): 0:(46.96875,1163.3584)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,3.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,3.0)
+:Sending Touch (ACTION_DOWN): 0:(307.0,107.0)
+:Sending Touch (ACTION_UP): 0:(307.89746,105.78223)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-3.0)
+    //[calendar_time:2026-12-02 16:45:12.409  system_uptime:72074]
+    // Sending event #600
+:Sending Touch (ACTION_DOWN): 0:(606.0,1269.0)
+:Sending Touch (ACTION_UP): 0:(599.39844,1263.7754)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,3.0)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-1.0)
+:Sending Touch (ACTION_DOWN): 0:(8.0,1189.0)
+:Sending Touch (ACTION_UP): 0:(5.9658203,1185.1953)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(939.0,1368.0)
+:Sending Touch (ACTION_UP): 0:(972.77734,1368.1475)
+:Sending Flip keyboardOpen=false
+Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)
+    // Injection Failed
+:Sending Touch (ACTION_DOWN): 0:(781.0,213.0)
+:Sending Touch (ACTION_UP): 0:(772.2041,272.42188)
+:Sending Touch (ACTION_DOWN): 0:(209.0,1038.0)
+:Sending Touch (ACTION_UP): 0:(200.8711,1039.706)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,-5.0)
+:Sending Touch (ACTION_DOWN): 0:(790.0,958.0)
+:Sending Touch (ACTION_UP): 0:(790.04004,972.5283)
+:Sending Touch (ACTION_DOWN): 0:(17.0,1045.0)
+:Sending Touch (ACTION_UP): 0:(17.950195,1025.4258)
+    //[calendar_time:2026-12-02 16:45:15.747  system_uptime:75413]
+    // Sending event #700
+    //[calendar_time:2026-12-02 16:45:15.868  system_uptime:75533]
+    // Sending event #700
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-4.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(711.0,907.0)
+:Sending Touch (ACTION_UP): 0:(715.43555,904.01074)
+:Sending Touch (ACTION_DOWN): 0:(1058.0,574.0)
+:Sending Touch (ACTION_UP): 0:(1066.9795,585.51465)
+:Sending Touch (ACTION_DOWN): 0:(26.0,56.0)
+:Sending Touch (ACTION_UP): 0:(139.55469,8.033203)
+:Sending Touch (ACTION_DOWN): 0:(532.0,462.0)
+:Sending Touch (ACTION_UP): 0:(528.29395,467.86426)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Flip keyboardOpen=true
+Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)
+    // Injection Failed
+:Sending Touch (ACTION_DOWN): 0:(381.0,1461.0)
+:Sending Touch (ACTION_UP): 0:(367.5332,1476.5195)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(1063.0,1392.0)
+:Sending Touch (ACTION_UP): 0:(1077.5342,1390.0732)
+:Sending Touch (ACTION_DOWN): 0:(205.0,1285.0)
+:Sending Touch (ACTION_UP): 0:(234.64648,1337.9053)
+:Sending Touch (ACTION_DOWN): 0:(597.0,804.0)
+:Sending Touch (ACTION_UP): 0:(599.9209,801.20605)
+:Sending Touch (ACTION_DOWN): 0:(310.0,1756.0)
+:Sending Touch (ACTION_UP): 0:(303.40625,1755.8027)
+:Sending Touch (ACTION_DOWN): 0:(747.0,121.0)
+:Sending Touch (ACTION_UP): 0:(794.6914,23.330078)
+:Sending Touch (ACTION_DOWN): 0:(499.0,1200.0)
+:Sending Touch (ACTION_UP): 0:(502.7207,1220.8008)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,-3.0)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+    //[calendar_time:2026-12-02 16:45:19.412  system_uptime:79077]
+    // Sending event #800
+:Sending Touch (ACTION_DOWN): 0:(445.0,354.0)
+:Sending Touch (ACTION_UP): 0:(444.61133,342.21973)
+:Sending Touch (ACTION_DOWN): 0:(651.0,1101.0)
+:Sending Touch (ACTION_UP): 0:(647.0244,1093.1104)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-2.0)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Trackball (ACTION_MOVE): 0:(1.0,4.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(192.0,1540.0)
+:Sending Touch (ACTION_UP): 0:(181.4873,1546.1582)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,1.0)
+    //[calendar_time:2026-12-02 16:45:21.412  system_uptime:81077]
+    // Sending event #900
+:Sending Touch (ACTION_DOWN): 0:(977.0,1548.0)
+:Sending Touch (ACTION_UP): 0:(956.4756,1533.1094)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-5.0)
+:Sending Touch (ACTION_DOWN): 0:(580.0,449.0)
+:Sending Touch (ACTION_UP): 0:(543.98535,384.12012)
+:Sending Touch (ACTION_DOWN): 0:(188.0,1398.0)
+:Sending Touch (ACTION_UP): 0:(138.1289,1452.627)
+:Sending Touch (ACTION_DOWN): 0:(262.0,1348.0)
+:Sending Touch (ACTION_UP): 0:(275.66406,1340.581)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,1.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,4.0)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(796.0,1326.0)
+:Sending Touch (ACTION_UP): 0:(817.08105,1289.6172)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,1.0)
+    //[calendar_time:2026-12-02 16:45:24.006  system_uptime:83671]
+    // Sending event #1000
+:Sending Touch (ACTION_DOWN): 0:(380.0,94.0)
+:Sending Touch (ACTION_UP): 0:(424.82617,98.31641)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Touch (ACTION_DOWN): 0:(596.0,1348.0)
+:Sending Touch (ACTION_UP): 0:(586.5166,1334.7334)
+:Sending Touch (ACTION_DOWN): 0:(954.0,1124.0)
+:Sending Touch (ACTION_UP): 0:(952.5547,1124.8447)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Touch (ACTION_DOWN): 0:(838.0,1408.0)
+:Sending Touch (ACTION_UP): 0:(840.0625,1407.5918)
+:Sending Touch (ACTION_DOWN): 0:(1056.0,1056.0)
+:Sending Touch (ACTION_UP): 0:(1073.456,1054.6729)
+:Sending Touch (ACTION_DOWN): 0:(772.0,279.0)
+:Sending Touch (ACTION_UP): 0:(768.0156,289.9756)
+:Sending Touch (ACTION_DOWN): 0:(281.0,1508.0)
+:Sending Touch (ACTION_UP): 0:(281.29883,1521.9121)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,4.0)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(94.0,1840.0)
+:Sending Touch (ACTION_UP): 0:(78.56836,1849.4785)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-1.0)
+:Sending Touch (ACTION_DOWN): 0:(1004.0,933.0)
+:Sending Touch (ACTION_UP): 0:(1008.79297,897.56836)
+:Sending Flip keyboardOpen=false
+Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)
+    // Injection Failed
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Touch (ACTION_DOWN): 0:(459.0,1586.0)
+:Sending Touch (ACTION_UP): 0:(453.3203,1599.3174)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,0.0)
+    //[calendar_time:2026-12-02 16:45:28.669  system_uptime:88335]
+    // Sending event #1100
+:Sending Touch (ACTION_DOWN): 0:(609.0,170.0)
+:Sending Touch (ACTION_UP): 0:(607.5488,180.63477)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-5.0)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.madhavp.utilzhub/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.madhavp.utilzhub/.MainActivity } in package com.madhavp.utilzhub
+:Sending Touch (ACTION_DOWN): 0:(1018.0,406.0)
+:Sending Touch (ACTION_UP): 0:(933.3135,470.6328)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,3.0)
+:Sending Touch (ACTION_DOWN): 0:(657.0,602.0)
+:Sending Touch (ACTION_UP): 0:(652.81934,602.0752)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(962.0,151.0)
+:Sending Touch (ACTION_UP): 0:(1041.5947,183.58887)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-4.0)
+:Sending Touch (ACTION_DOWN): 0:(984.0,445.0)
+:Sending Touch (ACTION_UP): 0:(974.0635,444.98828)
+:Sending Touch (ACTION_DOWN): 0:(671.0,400.0)
+:Sending Touch (ACTION_UP): 0:(668.4121,399.23926)
+:Sending Touch (ACTION_DOWN): 0:(674.0,1489.0)
+    //[calendar_time:2026-12-02 16:45:31.641  system_uptime:91307]
+    // Sending event #1200
+:Sending Touch (ACTION_UP): 0:(722.0137,1480.1348)
+:Sending Flip keyboardOpen=true
+Got IOException performing flipjava.io.FileNotFoundException: /dev/input/event0: open failed: EACCES (Permission denied)
+    // Injection Failed
+:Sending Touch (ACTION_DOWN): 0:(868.0,843.0)
+:Sending Touch (ACTION_UP): 0:(871.8965,834.667)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(765.0,1708.0)
+:Sending Touch (ACTION_UP): 0:(763.0342,1724.0371)
+:Sending Touch (ACTION_DOWN): 0:(994.0,1420.0)
+:Sending Touch (ACTION_UP): 0:(996.91895,1417.7207)
+:Sending Touch (ACTION_DOWN): 0:(182.0,290.0)
+:Sending Touch (ACTION_UP): 0:(216.91992,259.93848)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-4.0)
+:Sending Touch (ACTION_DOWN): 0:(168.0,1749.0)
+:Sending Touch (ACTION_UP): 0:(272.40723,1715.2832)
+:Sending Touch (ACTION_DOWN): 0:(391.0,1850.0)
+:Sending Touch (ACTION_UP): 0:(389.48242,1850.751)
+:Sending Touch (ACTION_DOWN): 0:(868.0,1007.0)
+:Sending Touch (ACTION_UP): 0:(858.97754,1006.7656)
+:Sending Touch (ACTION_DOWN): 0:(497.0,1652.0)
+:Sending Touch (ACTION_UP): 0:(491.83496,1650.4619)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,2.0)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(432.0,556.0)
+    //[calendar_time:2026-12-02 16:45:35.108  system_uptime:94773]
+    // Sending event #1300
+:Sending Touch (ACTION_UP): 0:(431.11914,568.0996)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(754.0,1420.0)
+:Sending Touch (ACTION_UP): 0:(761.7246,1459.0234)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-3.0)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-4.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,2.0)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(128.0,1834.0)
+:Sending Touch (ACTION_UP): 0:(124.54004,1841.3545)
+    //[calendar_time:2026-12-02 16:45:37.603  system_uptime:97269]
+    // Sending event #1400
+:Sending Touch (ACTION_DOWN): 0:(54.0,1599.0)
+:Sending Touch (ACTION_UP): 0:(78.26953,1548.0898)
+:Sending Touch (ACTION_DOWN): 0:(82.0,1129.0)
+:Sending Touch (ACTION_UP): 0:(67.706055,1141.6934)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,3.0)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,3.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-4.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(121.0,1555.0)
+:Sending Touch (ACTION_UP): 0:(130.33105,1555.2373)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-1.0)
+:Sending Touch (ACTION_DOWN): 0:(216.0,546.0)
+:Sending Touch (ACTION_UP): 0:(248.77148,522.709)
+:Sending Touch (ACTION_DOWN): 0:(736.0,786.0)
+:Sending Touch (ACTION_UP): 0:(747.7744,780.708)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(1051.0,1525.0)
+:Sending Touch (ACTION_UP): 0:(1050.5732,1559.0625)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,4.0)
+Events injected: 1500
+:Sending rotation degree=0, persist=false
+:Dropped: keys=0 pointers=0 trackballs=0 flips=4 rotations=0
+## Network stats: elapsed time=45217ms (0ms mobile, 0ms wifi, 45217ms not connected)
+// Monkey finished
